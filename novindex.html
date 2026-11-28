@@ -1,0 +1,2397 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đề Kiểm Tra Tiếng Anh Lớp 3A7 - Tháng 10 | Ms. Lâm Oanh</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Nunito & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Canvas Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <style>
+    :root {
+      --primary: #0284c7;
+      --secondary: #f59e0b;
+      --accent: #ec4899;
+    }
+
+    body {
+      font-family: 'Nunito', 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      /* Nền dải màu Gradient chuyển động loang mượt mà liên tục */
+      background: linear-gradient(-45deg, #a1c4fd, #c2e9fb, #fbc2eb, #a6c1ee, #84fab0, #8fd3f4);
+      background-size: 400% 400%;
+      animation: gradientBG 16s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Lớp SVG họa tiết vui nhộn lơ lửng độc lập ở phía trên */
+    .floating-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .float-item {
+      position: absolute;
+      opacity: 0.55;
+      animation: floatUpDown 7s ease-in-out infinite;
+      filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.08));
+    }
+
+    @keyframes floatUpDown {
+      0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
+      50% { transform: translateY(-22px) rotate(10deg) scale(1.06); }
+    }
+
+    /* Hiệu ứng rung lắc khi chọn sai */
+    @keyframes shakeAnim {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-8px); }
+      40% { transform: translateX(8px); }
+      60% { transform: translateX(-6px); }
+      80% { transform: translateX(6px); }
+    }
+    .shake {
+      animation: shakeAnim 0.45s cubic-bezier(.36,.07,.19,.97) both;
+    }
+
+    /* Hiệu ứng nảy nhẹ cho Doraemon */
+    @keyframes doraBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    .doraemon-float {
+      animation: doraBounce 3s ease-in-out infinite;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.4);
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #38bdf8;
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0284c7;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 12px 32px -4px rgba(14, 116, 144, 0.14);
+    }
+
+    .tile-btn {
+      transition: all 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+      user-select: none;
+    }
+    .tile-btn:active {
+      transform: scale(0.94);
+    }
+  </style>
+</head>
+<body class="text-slate-800 relative">
+
+  <!-- LỚP SVG HỌA TIẾT LƠ LỬNG VUI NHỘN (Ngôi sao, Trái cây, Bông hoa, Mèo con) -->
+  <div class="floating-layer" aria-hidden="true">
+    <!-- Ngôi sao vàng -->
+    <svg class="float-item w-12 h-12 top-10 left-[5%]" style="animation-delay: 0s;" viewBox="0 0 64 64">
+      <polygon points="32,4 40,22 60,24 45,38 49,58 32,48 15,58 19,38 4,24 24,22" fill="#FACC15" stroke="#EAB308" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="27" cy="29" r="2" fill="#713F12"/><circle cx="37" cy="29" r="2" fill="#713F12"/>
+      <path d="M29 34 Q32 37 35 34" stroke="#713F12" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </svg>
+
+    <!-- Trái dâu tây -->
+    <svg class="float-item w-12 h-12 top-28 right-[7%]" style="animation-delay: 1.2s;" viewBox="0 0 64 64">
+      <path d="M32 56 C18 46 12 32 16 20 C20 12 44 12 48 20 C52 32 46 46 32 56 Z" fill="#FB7185" stroke="#E11D48" stroke-width="3"/>
+      <path d="M22 15 L32 22 L42 15 L36 10 L32 15 L28 10 Z" fill="#4ADE80" stroke="#16A34A" stroke-width="2"/>
+      <circle cx="26" cy="28" r="1.8" fill="#FEF08A"/><circle cx="38" cy="28" r="1.8" fill="#FEF08A"/>
+      <circle cx="32" cy="36" r="1.8" fill="#FEF08A"/><circle cx="27" cy="43" r="1.8" fill="#FEF08A"/>
+      <circle cx="37" cy="43" r="1.8" fill="#FEF08A"/>
+    </svg>
+
+    <!-- Bông hoa hồng phấn -->
+    <svg class="float-item w-14 h-14 top-[42%] left-[3%]" style="animation-delay: 2.1s;" viewBox="0 0 64 64">
+      <circle cx="32" cy="16" r="10" fill="#F472B6"/>
+      <circle cx="46" cy="26" r="10" fill="#F472B6"/>
+      <circle cx="41" cy="43" r="10" fill="#F472B6"/>
+      <circle cx="23" cy="43" r="10" fill="#F472B6"/>
+      <circle cx="18" cy="26" r="10" fill="#F472B6"/>
+      <circle cx="32" cy="31" r="10" fill="#FDE047" stroke="#EAB308" stroke-width="2"/>
+    </svg>
+
+    <!-- Mèo con dễ thương -->
+    <svg class="float-item w-14 h-14 bottom-24 right-[4%]" style="animation-delay: 0.8s;" viewBox="0 0 64 64">
+      <polygon points="14,24 18,8 30,18" fill="#FDBA74" stroke="#EA580C" stroke-width="2.5" stroke-linejoin="round"/>
+      <polygon points="50,24 46,8 34,18" fill="#FDBA74" stroke="#EA580C" stroke-width="2.5" stroke-linejoin="round"/>
+      <ellipse cx="32" cy="36" rx="20" ry="17" fill="#FED7AA" stroke="#EA580C" stroke-width="2.5"/>
+      <circle cx="25" cy="34" r="2.5" fill="#431407"/><circle cx="39" cy="34" r="2.5" fill="#431407"/>
+      <polygon points="30,39 34,39 32,42" fill="#FB7185"/>
+      <path d="M27 44 Q32 47 32 42 Q32 47 37 44" stroke="#431407" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </svg>
+
+    <!-- Trái cam tươi -->
+    <svg class="float-item w-11 h-11 bottom-16 left-[8%]" style="animation-delay: 3s;" viewBox="0 0 64 64">
+      <circle cx="32" cy="35" r="19" fill="#FB923C" stroke="#EA580C" stroke-width="3"/>
+      <path d="M32 16 Q42 8 48 16 Q40 22 32 16 Z" fill="#22C55E"/>
+      <circle cx="25" cy="30" r="1.5" fill="#FFEDD5"/><circle cx="38" cy="40" r="1.5" fill="#FFEDD5"/>
+    </svg>
+
+    <!-- Ngôi sao xanh ngọc -->
+    <svg class="float-item w-10 h-10 top-[68%] right-[12%]" style="animation-delay: 1.7s;" viewBox="0 0 64 64">
+      <polygon points="32,4 40,22 60,24 45,38 49,58 32,48 15,58 19,38 4,24 24,22" fill="#34D399" stroke="#059669" stroke-width="3" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <!-- CONTAINER CHÍNH -->
+  <div class="relative z-10 max-w-6xl mx-auto px-3 sm:px-6 py-5 pb-24">
+
+    <!-- HEADER & THÔNG TIN ĐỀ THI + NHÂN VẬT DORAEMON -->
+    <header class="glass-card rounded-3xl p-4 sm:p-6 mb-6 relative overflow-hidden">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+        <!-- Cột trái: Doraemon SVG sắc nét + Tiêu đề -->
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <!-- Doraemon Illustration SVG -->
+          <div class="doraemon-float flex-shrink-0 bg-sky-100/80 p-2.5 rounded-3xl border-2 border-sky-300 shadow-inner">
+            <svg class="w-20 h-20 sm:w-24 sm:h-24" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <!-- Đầu xanh Doraemon -->
+              <circle cx="60" cy="58" r="46" fill="#0096D6" stroke="#1E293B" stroke-width="3"/>
+              <!-- Khuôn mặt trắng -->
+              <ellipse cx="60" cy="66" rx="38" ry="34" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+              <!-- Hai mắt -->
+              <ellipse cx="50" cy="36" rx="9" ry="11" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+              <ellipse cx="70" cy="36" rx="9" ry="11" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+              <!-- Con ngươi -->
+              <circle cx="53" cy="37" r="3" fill="#1E293B"/>
+              <circle cx="67" cy="37" r="3" fill="#1E293B"/>
+              <circle cx="54" cy="36" r="1" fill="#FFFFFF"/>
+              <circle cx="68" cy="36" r="1" fill="#FFFFFF"/>
+              <!-- Mũi đỏ -->
+              <circle cx="60" cy="47" r="5.5" fill="#E11D48" stroke="#1E293B" stroke-width="2"/>
+              <circle cx="58" cy="45" r="1.5" fill="#FFFFFF"/>
+              <!-- Đường nhân trung & miệng cười -->
+              <line x1="60" y1="52.5" x2="60" y2="74" stroke="#1E293B" stroke-width="2.5"/>
+              <path d="M35 68 Q60 92 85 68" fill="none" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- Râu mèo 6 sợi -->
+              <line x1="26" y1="52" x2="44" y2="56" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+              <line x1="24" y1="60" x2="43" y2="61" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+              <line x1="27" y1="68" x2="44" y2="66" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+              <line x1="94" y1="52" x2="76" y2="56" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+              <line x1="96" y1="60" x2="77" y2="61" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+              <line x1="93" y1="68" x2="76" y2="66" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+              <!-- Vòng cổ đỏ & chuông vàng -->
+              <rect x="34" y="96" width="52" height="8" rx="4" fill="#E11D48" stroke="#1E293B" stroke-width="2"/>
+              <circle cx="60" cy="102" r="7" fill="#FACC15" stroke="#1E293B" stroke-width="2"/>
+              <line x1="54" y1="101" x2="66" y2="101" stroke="#1E293B" stroke-width="1.5"/>
+              <circle cx="60" cy="104" r="1.8" fill="#1E293B"/>
+            </svg>
+          </div>
+
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs sm:text-sm font-extrabold mb-1.5">
+              <span>🎓 LỚP 3A7</span>
+              <span>•</span>
+              <span>👩‍🏫 Giáo viên: Ms. Lâm Oanh</span>
+            </div>
+            <h1 class="text-xl sm:text-2xl md:text-3xl font-black text-sky-900 tracking-tight">
+              ĐỀ KIỂM TRA TIẾNG ANH THÁNG 10
+            </h1>
+            <p class="text-slate-600 text-xs sm:text-sm font-semibold mt-1">
+              Tổng số: <span class="text-sky-700 font-bold">40 câu hỏi</span> (8 phần) • Thời gian làm bài: <span class="text-amber-600 font-bold">40 phút</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Cột phải: Nhập tên học sinh & Đồng hồ đếm ngược -->
+        <div class="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end gap-3 w-full lg:w-auto">
+          <div class="flex items-center gap-2 bg-white px-3.5 py-2 rounded-2xl border-2 border-sky-200 shadow-sm w-full sm:w-64">
+            <span class="text-lg">✏️</span>
+            <input
+              type="text"
+              id="studentNameInput"
+              placeholder="Nhập họ và tên của con..."
+              class="w-full text-sm font-bold text-slate-800 placeholder-slate-400 focus:outline-none"
+            />
+          </div>
+
+          <div class="flex items-center justify-between sm:justify-end gap-2">
+            <!-- Nút bật/tắt âm thanh -->
+            <button
+              id="soundToggleBtn"
+              onclick="toggleSound()"
+              title="Bật / Tắt âm thanh"
+              class="px-3 py-2 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-800 font-bold text-sm border-2 border-amber-300 transition flex items-center gap-1.5"
+            >
+              <span id="soundIcon">🔊</span>
+              <span class="hidden sm:inline">Âm thanh</span>
+            </button>
+
+            <!-- Đồng hồ 40:00 -->
+            <div class="flex items-center gap-2 bg-gradient-to-r from-sky-600 to-indigo-600 text-white px-4 py-2 rounded-2xl shadow-md font-black text-base sm:text-lg">
+              <span>⏱️</span>
+              <span id="timerDisplay">40:00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thanh tiến độ làm bài -->
+      <div class="mt-4 pt-3 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-2">
+        <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-slate-600">
+          <span>📊 Tiến độ hoàn thành:</span>
+          <span id="progressText" class="text-sky-700 font-black">0 / 40 câu</span>
+        </div>
+        <div class="w-full sm:w-2/3 bg-slate-200/80 h-3 rounded-full overflow-hidden p-0.5">
+          <div id="progressBar" class="bg-gradient-to-r from-sky-400 via-teal-400 to-emerald-500 h-full rounded-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- BANNER CHẾ ĐỘ REVIEW SAU KHI NỘP BÀI (Ẩn mặc định) -->
+    <div id="reviewBanner" class="hidden glass-card rounded-3xl p-4 sm:p-5 mb-6 border-2 border-amber-400 bg-amber-50/95">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="text-3xl">📋</div>
+          <div>
+            <h2 class="text-base sm:text-lg font-black text-amber-900">
+              CHẾ ĐỘ XEM LẠI BÀI LÀM & GIẢI THÍCH CHI TIẾT
+            </h2>
+            <p class="text-xs sm:text-sm text-amber-800 font-semibold">
+              Các câu đúng có viền <span class="text-emerald-700 font-bold">XANH LÁ</span>, các câu sai có viền <span class="text-rose-700 font-bold">ĐỎ</span> kèm giải thích vì sao sai &amp; vì sao đúng bên dưới.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button
+            onclick="openReportModal()"
+            class="px-4 py-2.5 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm shadow-md transition"
+          >
+            📊 Mở lại Báo Cáo Năng Lực
+          </button>
+          <button
+            onclick="resetExam()"
+            class="px-4 py-2.5 rounded-2xl bg-white hover:bg-slate-100 text-slate-700 border-2 border-slate-300 font-extrabold text-sm transition"
+          >
+            🔄 Làm lại bài mới
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- NỘI DUNG 8 PHẦN BÀI THI (40 CÂU HỎI) -->
+    <main id="examContainer" class="space-y-8">
+      <!-- Phần I: Odd one out (Câu 1 - 5) -->
+      <section id="section-1" class="glass-card rounded-3xl p-5 sm:p-7">
+        <div class="flex items-center gap-3 mb-4 pb-3 border-b-2 border-sky-100">
+          <span class="w-10 h-10 rounded-2xl bg-sky-500 text-white font-black flex items-center justify-center text-lg shadow">I</span>
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-sky-900">Khoanh vào từ khác với từ còn lại (Circle the odd one out)</h2>
+            <p class="text-xs sm:text-sm text-slate-500 font-semibold">Câu 1 – 5 • Bấm chọn 1 từ khác nhóm nghĩa với 3 từ còn lại (Đáp án tự động xáo trộn mỗi lượt)</p>
+          </div>
+        </div>
+        <div id="part1Questions" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </section>
+
+      <!-- Phần II: Unscramble the letters (Câu 6 - 10) -->
+      <section id="section-2" class="glass-card rounded-3xl p-5 sm:p-7">
+        <div class="flex items-center gap-3 mb-4 pb-3 border-b-2 border-amber-100">
+          <span class="w-10 h-10 rounded-2xl bg-amber-500 text-white font-black flex items-center justify-center text-lg shadow">II</span>
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-amber-900">Sắp xếp các chữ cái để tạo thành từ đúng (Unscramble the letters)</h2>
+            <p class="text-xs sm:text-sm text-slate-500 font-semibold">Câu 6 – 10 • Bấm lần lượt vào các thẻ chữ cái bên dưới để ghép thành từ tiếng Anh hoàn chỉnh</p>
+          </div>
+        </div>
+        <div id="part2Questions" class="space-y-4"></div>
+      </section>
+
+      <!-- Phần III: Read and complete (Câu 11 - 15) -->
+      <section id="section-3" class="glass-card rounded-3xl p-5 sm:p-7">
+        <div class="flex items-center gap-3 mb-4 pb-3 border-b-2 border-emerald-100">
+          <span class="w-10 h-10 rounded-2xl bg-emerald-500 text-white font-black flex items-center justify-center text-lg shadow">III</span>
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-emerald-900">Điền từ cho sẵn vào chỗ trống thích hợp (Read and complete)</h2>
+            <p class="text-xs sm:text-sm text-slate-500 font-semibold">Câu 11 – 15 • Bấm chọn từ ở Ngân hàng từ bên dưới rồi bấm vào ô trống (hoặc chọn trực tiếp)</p>
+          </div>
+        </div>
+
+        <!-- Word Bank -->
+        <div class="bg-emerald-50/90 border-2 border-emerald-200 rounded-2xl p-3.5 mb-5 flex flex-wrap items-center gap-2.5">
+          <span class="text-xs sm:text-sm font-black text-emerald-800 mr-1">📦 Từ cho sẵn:</span>
+          <div id="wordBankContainer" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div id="part3Questions" class="space-y-3.5"></div>
+      </section>
+
+      <!-- Phần IV: Read and match (Câu 16 - 20) -->
+      <section id="section-4" class="glass-card rounded-3xl p-5 sm:p-7">
+        <div class="flex items-center gap-3 mb-4 pb-3 border-b-2 border-purple-100">
+          <span class="w-10 h-10 rounded-2xl bg-purple-500 text-white font-black flex items-center justify-center text-lg shadow">IV</span>
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-purple-900">Nối cột A với cột B (Read and match)</h2>
+            <p class="text-xs sm:text-sm text-slate-500 font-semibold">Câu 16 – 20 • Bấm chọn 1 câu ở Cột A, sau đó bấm chọn câu trả lời tương ứng ở Cột B để nối</p>
+          </div>
+        </div>
+        <div id="part4Questions"></div>
+      </section>
+
+      <!-- Phần V: Reorder the words (Câu 21 - 25) -->
+      <section id="section-5" class="glass-card rounded-3xl p-5 sm:p-7">
+        <div class="flex items-center gap-3 mb-4 pb-3 border-b-2 border-pink-100">
+          <span class="w-10 h-10 rounded-2xl bg-pink-500 text-white font-black flex items-center justify-center text-lg shadow">V</span>
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-pink-900">Sắp xếp các từ để tạo thành câu đúng (Reorder the words)</h2>
+            <p class="text-xs sm:text-sm text-slate-500 font-semibold">Câu 21 – 25 • Bấm chọn các thẻ từ theo đúng trật tự câu (có thể kéo thả hoặc bấm để xếp)</p>
+          </div>
+        </div>
+        <div id="part5Questions" class="space-y-4"></div>
+      </section>
+
+      <!-- Phần VI: Find the mistake and rewrite (Câu 26 - 30) -->
+      <section id="section-6" class="glass-card rounded-3xl p-5 sm:p-7">
+        <div class="flex items-center gap-3 mb-4 pb-3 border-b-2 border-rose-100">
+          <span class="w-10 h-10 rounded-2xl bg-rose-500 text-white font-black flex items-center justify-center text-lg shadow">VI</span>
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-rose-900">Tìm lỗi sai và sửa lại cho đúng (Find the mistake and correct it)</h2>
+            <p class="text-xs sm:text-sm text-slate-500 font-semibold">Câu 26 – 30 • Bước 1: Bấm chọn từ bị sai trong câu • Bước 2: Gõ từ sửa đúng vào ô bên cạnh</p>
+          </div>
+        </div>
+        <div id="part6Questions" class="space-y-4"></div>
+      </section>
+
+      <!-- Phần VII: Reading True/False - Side-by-Side (Câu 31 - 35) -->
+      <section id="section-7" class="glass-card rounded-3xl p-5 sm:p-7">
+        <div class="flex items-center gap-3 mb-4 pb-3 border-b-2 border-cyan-100">
+          <span class="w-10 h-10 rounded-2xl bg-cyan-600 text-white font-black flex items-center justify-center text-lg shadow">VII</span>
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-cyan-900">Đọc đoạn văn sau và chọn T (True - Đúng) hay F (False - Sai)</h2>
+            <p class="text-xs sm:text-sm text-slate-500 font-semibold">Câu 31 – 35 • Đối chiếu thông tin đoạn văn bên trái với từng nhận định bên phải</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Cột trái: Đoạn văn đọc hiểu -->
+          <div class="lg:col-span-5 lg:sticky lg:top-4 bg-gradient-to-br from-cyan-50 to-sky-100/80 border-2 border-cyan-200 rounded-2xl p-5 shadow-inner">
+            <div class="flex items-center gap-2 text-cyan-800 font-black text-sm mb-3">
+              <span>📖</span>
+              <span>READING PASSAGE 1 (Lucy's School)</span>
+            </div>
+            <p class="text-slate-800 text-base sm:text-lg leading-relaxed font-semibold">
+              Hello! My name is <span class="bg-yellow-200/70 px-1 rounded">Lucy</span>. I’m <span class="bg-yellow-200/70 px-1 rounded">eight years old</span>. I go to Rose Primary School. This is my classroom. It is <span class="bg-yellow-200/70 px-1 rounded">big and new</span>. On my desk, I have a <span class="bg-yellow-200/70 px-1 rounded">pink school bag</span>, two red pens and an eraser. At break time, I <span class="bg-yellow-200/70 px-1 rounded">chat with my friends</span> in the playground. My best friend is <span class="bg-yellow-200/70 px-1 rounded">Minh</span>. He likes <span class="bg-yellow-200/70 px-1 rounded">playing football</span> at break time.
+            </p>
+          </div>
+
+          <!-- Cột phải: Câu hỏi T / F -->
+          <div id="part7Questions" class="lg:col-span-7 space-y-3.5"></div>
+        </div>
+      </section>
+
+      <!-- Phần VIII: Reading Answer Questions - Side-by-Side (Câu 36 - 40) -->
+      <section id="section-8" class="glass-card rounded-3xl p-5 sm:p-7">
+        <div class="flex items-center gap-3 mb-4 pb-3 border-b-2 border-indigo-100">
+          <span class="w-10 h-10 rounded-2xl bg-indigo-600 text-white font-black flex items-center justify-center text-lg shadow">VIII</span>
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-indigo-900">Đọc đoạn văn sau và trả lời câu hỏi (Read the passage and answer the questions)</h2>
+            <p class="text-xs sm:text-sm text-slate-500 font-semibold">Câu 36 – 40 • Đọc đoạn văn bên trái và viết câu trả lời chính xác vào ô bên phải</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Cột trái: Đoạn văn đọc hiểu -->
+          <div class="lg:col-span-5 lg:sticky lg:top-4 bg-gradient-to-br from-indigo-50 to-purple-100/80 border-2 border-indigo-200 rounded-2xl p-5 shadow-inner">
+            <div class="flex items-center gap-2 text-indigo-800 font-black text-sm mb-3">
+              <span>📖</span>
+              <span>READING PASSAGE 2 (Nam &amp; Mai)</span>
+            </div>
+            <p class="text-slate-800 text-base sm:text-lg leading-relaxed font-semibold">
+              Hi! My name is <span class="bg-indigo-200/70 px-1 rounded">Nam</span>. I’m in Class 3A. My hobby is <span class="bg-indigo-200/70 px-1 rounded">drawing</span>. Today, I go to the art room with my friend, <span class="bg-indigo-200/70 px-1 rounded">Mai</span>. Mai’s hobby is <span class="bg-indigo-200/70 px-1 rounded">painting</span>. Look! That is our school library. It is <span class="bg-indigo-200/70 px-1 rounded">old but very large</span>. In the library, we have many books. My favourite book is <span class="bg-indigo-200/70 px-1 rounded">blue and yellow</span>.
+            </p>
+          </div>
+
+          <!-- Cột phải: Câu hỏi tự điền -->
+          <div id="part8Questions" class="lg:col-span-7 space-y-4"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- NÚT NỘP BÀI CỐ ĐỊNH Ở DƯỚI CÙNG -->
+    <div id="submitBar" class="fixed bottom-0 left-0 right-0 z-30 bg-white/95 backdrop-blur-md border-t-2 border-sky-200 py-3 px-4 shadow-2xl">
+      <div class="max-w-6xl mx-auto flex items-center justify-between gap-4">
+        <div class="hidden sm:flex items-center gap-2 text-sm font-bold text-slate-700">
+          <span>💡 Kiểm tra kỹ 40 câu trước khi nộp bài nhé!</span>
+        </div>
+        <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
+          <button
+            id="submitExamBtn"
+            onclick="handleSubmitExam()"
+            class="w-full sm:w-auto px-7 py-3 rounded-2xl bg-gradient-to-r from-emerald-500 via-teal-500 to-sky-600 hover:from-emerald-600 hover:to-sky-700 text-white font-black text-base sm:text-lg shadow-lg shadow-sky-500/30 transform hover:-translate-y-0.5 transition flex items-center justify-center gap-2"
+          >
+            <span>🚀 NỘP BÀI &amp; CHẤM ĐIỂM</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP 1: KẾT QUẢ TỔNG QUAN & ĐỘNG VIÊN -->
+  <div id="scorePopupModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border-4 border-sky-300 text-center relative animate-[fadeIn_0.25s_ease-out]">
+      <div class="w-20 h-20 mx-auto mb-3 bg-amber-100 rounded-full flex items-center justify-center text-4xl border-4 border-amber-300 shadow">
+        🏆
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-black text-sky-900 mb-1">HOÀN THÀNH BÀI THI!</h2>
+      <p id="popupStudentName" class="text-sm font-bold text-slate-500 mb-4">Học sinh lớp 3A7</p>
+
+      <div class="grid grid-cols-2 gap-3 mb-4">
+        <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl p-3">
+          <div class="text-xs font-extrabold text-sky-700 uppercase">Số câu đúng</div>
+          <div id="popupCorrectCount" class="text-2xl sm:text-3xl font-black text-sky-900 mt-1">0 / 40</div>
+        </div>
+        <div class="bg-amber-50 border-2 border-amber-200 rounded-2xl p-3">
+          <div class="text-xs font-extrabold text-amber-700 uppercase">Điểm quy đổi</div>
+          <div id="popupScore10" class="text-2xl sm:text-3xl font-black text-amber-600 mt-1">0.0 đ</div>
+        </div>
+      </div>
+
+      <div id="popupEncouragement" class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-4 text-sm font-bold text-emerald-900 mb-6 leading-relaxed">
+        Lời nhận xét từ Ms. Lâm Oanh &amp; Doraemon...
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <button
+          onclick="openReportModal()"
+          class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-indigo-600 to-sky-600 hover:from-indigo-700 hover:to-sky-700 text-white font-black text-base shadow-lg transition"
+        >
+          📊 Xem Báo Cáo Năng Lực Chi Tiết (4 Bước)
+        </button>
+        <button
+          onclick="closeAllModalsToReview()"
+          class="w-full py-3 px-5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold text-sm transition"
+        >
+          🔍 Quay lại trang làm bài để xem từng câu Đúng / Sai
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP 2: BÁO CÁO PHÂN TÍCH NĂNG LỰC 4 BƯỚC CHUẨN SƯ PHẠM -->
+  <div id="reportModal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[92vh] flex flex-col shadow-2xl border-4 border-indigo-300 overflow-hidden">
+      <!-- Header Modal -->
+      <div class="bg-gradient-to-r from-indigo-700 via-sky-700 to-cyan-600 text-white p-4 sm:p-6 flex items-center justify-between">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full">Hệ thống Chẩn đoán Năng lực Tiếng Anh</span>
+          <h2 class="text-lg sm:text-2xl font-black mt-1">BÁO CÁO PHÂN TÍCH KẾT QUẢ &amp; NĂNG LỰC HỌC SINH</h2>
+        </div>
+        <button onclick="closeAllModalsToReview()" class="w-10 h-10 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center text-xl font-black transition">
+          ✕
+        </button>
+      </div>
+
+      <!-- Body Modal (Cuộn nội dung) -->
+      <div id="reportBodyContent" class="p-4 sm:p-6 overflow-y-auto space-y-6 text-slate-800">
+        <!-- Nội dung được render bằng JS theo đúng 4 bước -->
+      </div>
+
+      <!-- Footer Modal -->
+      <div class="bg-slate-50 border-t border-slate-200 p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <span class="text-xs font-bold text-slate-500">Giáo viên phụ trách: Ms. Lâm Oanh • Lớp 3A7</span>
+        <button
+          onclick="closeAllModalsToReview()"
+          class="w-full sm:w-auto px-6 py-2.5 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-black text-sm shadow transition"
+        >
+          🔍 Về lại bài làm (Xem câu sai tô ĐỎ &amp; Giải thích)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HỘP THÔNG BÁO TOAST THAY THẾ ALERT() -->
+  <div id="toastBox" class="fixed top-5 right-5 z-50 hidden max-w-sm bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl font-bold text-sm flex items-center gap-2.5 border border-slate-700">
+    <span id="toastIcon">🔔</span>
+    <span id="toastMsg">Thông báo</span>
+  </div>
+
+  <script>
+    /* =========================================================================
+       1. HỆ THỐNG ÂM THANH GAMIFICATION (Web Audio API - Không phụ thuộc link ngoài)
+       ========================================================================= */
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    function initAudio() {
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (AudioContext) audioCtx = new AudioContext();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+    }
+
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      document.getElementById('soundIcon').textContent = soundEnabled ? '🔊' : '🔇';
+      showToast(soundEnabled ? 'Đã bật âm thanh vui nhộn!' : 'Đã tắt âm thanh.');
+    }
+
+    // Âm thanh Ding / Chime trong trẻo khi chọn đúng hoặc thao tác tích cực
+    function playDingSound() {
+      if (!soundEnabled) return;
+      try {
+        initAudio();
+        const now = audioCtx.currentTime;
+        const osc1 = audioCtx.createOscillator();
+        const osc2 = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+
+        osc1.type = 'sine';
+        osc2.type = 'triangle';
+        osc1.frequency.setValueAtTime(587.33, now); // D5
+        osc1.frequency.setValueAtTime(880, now + 0.08); // A5
+        osc2.frequency.setValueAtTime(1174.66, now + 0.08); // D6
+
+        gain.gain.setValueAtTime(0.18, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.45);
+
+        osc1.connect(gain);
+        osc2.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc1.start(now);
+        osc2.start(now + 0.08);
+        osc1.stop(now + 0.45);
+        osc2.stop(now + 0.45);
+      } catch (e) {}
+    }
+
+    // Âm thanh Buzz / Error nhẹ nhàng vui nhộn khi chọn sai
+    function playBuzzSound() {
+      if (!soundEnabled) return;
+      try {
+        initAudio();
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(190, now);
+        osc.frequency.linearRampToValueAtTime(135, now + 0.25);
+
+        gain.gain.setValueAtTime(0.14, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc.start(now);
+        osc.stop(now + 0.28);
+      } catch (e) {}
+    }
+
+    // Âm thanh click nhẹ
+    function playClickSound() {
+      if (!soundEnabled) return;
+      try {
+        initAudio();
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(520, now);
+        gain.gain.setValueAtTime(0.08, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.08);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.08);
+      } catch (e) {}
+    }
+
+    function triggerConfetti() {
+      if (typeof confetti === 'function') {
+        confetti({
+          particleCount: 90,
+          spread: 75,
+          origin: { y: 0.6 }
+        });
+      }
+    }
+
+    function showToast(msg, icon = '🔔') {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastMsg').textContent = msg;
+      document.getElementById('toastIcon').textContent = icon;
+      box.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 3000);
+    }
+
+    /* =========================================================================
+       2. THUẬT TOÁN SHUFFLEARRAY & DỮ LIỆU ĐỀ THI 40 CÂU (MA TRẬN KIẾN THỨC)
+       ========================================================================= */
+    function shuffleArray(array) {
+      const arr = [...array];
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    // Chuẩn hóa chuỗi so sánh tự luận (bỏ hoa/thường, dấu chấm cuối câu, khoảng trắng thừa, dấu nháy cong)
+    function normalizeText(str) {
+      if (!str) return '';
+      return str
+        .toString()
+        .toLowerCase()
+        .replace(/[’‘]/g, "'")
+        .replace(/[.!?]+$/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    // Dữ liệu 40 câu hỏi đầy đủ + Ánh xạ Ma trận kiến thức + Giải thích sư phạm
+    const EXAM_DATA = {
+      part1: [
+        {
+          id: 1,
+          domain: 'vocab',
+          skillName: 'Từ vựng & Phân loại từ (Số đếm vs Tính từ)',
+          options: ['eight', 'ten', 'fine', 'seven'],
+          correct: 'fine',
+          explanation: '<b>"fine"</b> (khỏe, tốt) là tính từ chỉ trạng thái sức khỏe. Các từ <b>eight</b> (số 8), <b>ten</b> (số 10), <b>seven</b> (số 7) đều là số đếm.'
+        },
+        {
+          id: 2,
+          domain: 'vocab',
+          skillName: 'Từ vựng & Phân loại từ (Bộ phận cơ thể vs Đồ dùng học tập)',
+          options: ['eye', 'ear', 'nose', 'ruler'],
+          correct: 'ruler',
+          explanation: '<b>"ruler"</b> (cây thước kẻ) là đồ dùng học tập. Các từ <b>eye</b> (mắt), <b>ear</b> (tai), <b>nose</b> (mũi) đều là bộ phận trên khuôn mặt.'
+        },
+        {
+          id: 3,
+          domain: 'vocab',
+          skillName: 'Từ vựng & Phân loại từ (Phòng chức năng trường học vs Hoạt động)',
+          options: ['library', 'playground', 'classroom', 'painting'],
+          correct: 'painting',
+          explanation: '<b>"painting"</b> (vẽ tranh/tô màu) là từ chỉ sở thích/hoạt động. Các từ <b>library</b> (thư viện), <b>playground</b> (sân chơi), <b>classroom</b> (phòng học) đều là địa điểm trong trường học.'
+        },
+        {
+          id: 4,
+          domain: 'vocab',
+          skillName: 'Từ vựng & Phân loại từ (Động từ mệnh lệnh lớp học vs Màu sắc)',
+          options: ['open', 'close', 'yellow', 'stand up'],
+          correct: 'yellow',
+          explanation: '<b>"yellow"</b> (màu vàng) là từ chỉ màu sắc. Các từ <b>open</b> (mở ra), <b>close</b> (đóng lại), <b>stand up</b> (đứng lên) đều là động từ chỉ hiệu lệnh trong lớp học.'
+        },
+        {
+          id: 5,
+          domain: 'vocab',
+          skillName: 'Từ vựng & Phân loại từ (Môn thể thao/Trò chơi vs Thời gian)',
+          options: ['badminton', 'football', 'chess', 'break time'],
+          correct: 'break time',
+          explanation: '<b>"break time"</b> (giờ ra chơi) là danh từ chỉ khoảng thời gian. Các từ <b>badminton</b> (cầu lông), <b>football</b> (bóng đá), <b>chess</b> (cờ vua) đều là tên các môn thể thao/trò chơi.'
+        }
+      ],
+      part2: [
+        {
+          id: 6,
+          num: 1,
+          domain: 'vocab',
+          skillName: 'Từ vựng & Chính tả (Chủ đề Giới thiệu bản thân)',
+          letters: ['e', 'n', 'm', 'a'],
+          correct: 'name',
+          explanation: 'Các chữ cái <b>e / n / m / a</b> ghép thành từ <b>"name"</b> (tên). Ví dụ: My name is Lucy.'
+        },
+        {
+          id: 7,
+          num: 2,
+          domain: 'vocab',
+          skillName: 'Từ vựng & Chính tả (Chủ đề Bạn bè)',
+          letters: ['d', 'f', 'n', 'r', 'e', 'i'],
+          correct: 'friend',
+          explanation: 'Các chữ cái <b>d / f / n / r / e / i</b> ghép thành từ <b>"friend"</b> (người bạn). Chú ý thứ tự nguyên âm <b>i - e</b>.'
+        },
+        {
+          id: 8,
+          num: 3,
+          domain: 'vocab',
+          skillName: 'Từ vựng & Chính tả (Chủ đề Sở thích)',
+          letters: ['n', 'g', 's', 'g', 'i', 'n', 'i'],
+          correct: 'singing',
+          explanation: 'Các chữ cái <b>n / g / s / g / i / n / i</b> ghép thành từ <b>"singing"</b> (ca hát - động từ sing thêm đuôi -ing).'
+        },
+        {
+          id: 9,
+          num: 4,
+          domain: 'vocab',
+          skillName: 'Từ vựng & Chính tả (Chủ đề Đồ dùng học tập)',
+          letters: ['r', 'a', 'e', 'r', 's', 'e'],
+          correct: 'eraser',
+          explanation: 'Các chữ cái <b>r / a / e / r / s / e</b> ghép thành từ <b>"eraser"</b> (cục tẩy/gôm).'
+        },
+        {
+          id: 10,
+          num: 5,
+          domain: 'vocab',
+          skillName: 'Từ vựng & Chính tả (Chủ đề Trường học)',
+          letters: ['b', 'r', 'a', 'l', 'i', 'r', 'y'],
+          correct: 'library',
+          explanation: 'Các chữ cái <b>b / r / a / l / i / r / y</b> ghép thành từ <b>"library"</b> (thư viện).'
+        }
+      ],
+      part3: [
+        {
+          id: 11,
+          num: 1,
+          domain: 'grammar',
+          skillName: 'Ngữ pháp & Cấu trúc hỏi/nói tuổi (years old)',
+          before: 'She is eight',
+          after: 'old.',
+          correct: 'years',
+          explanation: 'Cấu trúc nói tuổi: <b>S + am/is/are + số tuổi + years old</b>. Vì 8 tuổi (số nhiều) nên dùng <b>"years"</b>.'
+        },
+        {
+          id: 12,
+          num: 2,
+          domain: 'grammar',
+          skillName: 'Ngữ pháp Mạo từ bất định (a / an)',
+          before: 'It’s',
+          after: 'apple.',
+          correct: 'an',
+          explanation: 'Danh từ <b>"apple"</b> bắt đầu bằng nguyên âm <b>"a"</b> (u, e, o, a, i) nên ta dùng mạo từ <b>"an"</b>.'
+        },
+        {
+          id: 13,
+          num: 3,
+          domain: 'grammar',
+          skillName: 'Ngữ pháp Câu xin phép lịch sự (May I...?)',
+          before: '',
+          after: 'I go out, teacher?',
+          correct: 'May',
+          explanation: 'Mẫu câu xin phép ra ngoài lớp học: <b>"May I go out, teacher?"</b> (Em xin phép ra ngoài được không ạ?).'
+        },
+        {
+          id: 14,
+          num: 4,
+          domain: 'grammar',
+          skillName: 'Ngữ pháp Câu hỏi về màu sắc (What colour...?)',
+          before: 'What',
+          after: 'are the school bags? – They’re blue.',
+          correct: 'colour',
+          explanation: 'Câu trả lời có từ chỉ màu sắc <b>"blue"</b> (màu xanh dương) nên câu hỏi phải hỏi về màu sắc: <b>"What colour...?"</b>.'
+        },
+        {
+          id: 15,
+          num: 5,
+          domain: 'grammar',
+          skillName: 'Ngữ pháp Thì hiện tại đơn ngôi thứ 3 số ít (He plays)',
+          before: 'He',
+          after: 'volleyball at break time.',
+          correct: 'plays',
+          explanation: 'Chủ ngữ là <b>"He"</b> (ngôi thứ 3 số ít) nên động từ <b>play</b> phải chia thêm <b>-s</b> thành <b>"plays"</b>.'
+        }
+      ],
+      part4: [
+        {
+          id: 16,
+          domain: 'comm',
+          skillName: 'Giao tiếp Hội thoại: Hỏi thăm sức khỏe',
+          left: '16. How are you?',
+          rightKey: 'b',
+          rightText: 'b. Fine, thank you.',
+          explanation: 'Câu hỏi thăm sức khỏe <b>"How are you?"</b> (Bạn có khỏe không?) được đáp lại bằng <b>"Fine, thank you."</b> (Mình khỏe, cảm ơn bạn).'
+        },
+        {
+          id: 17,
+          domain: 'comm',
+          skillName: 'Giao tiếp Hội thoại: Hỏi về sở thích của cô ấy',
+          left: '17. What’s her hobby?',
+          rightKey: 'd',
+          rightText: 'd. She likes cooking.',
+          explanation: 'Câu hỏi sở thích của nữ giới <b>"What’s her hobby?"</b> trả lời bằng chủ ngữ <b>"She likes..."</b> -> <b>"She likes cooking."</b> (Cô ấy thích nấu ăn).'
+        },
+        {
+          id: 18,
+          domain: 'comm',
+          skillName: 'Giao tiếp Hội thoại: Câu hỏi Yes/No về trường học',
+          left: '18. Is that our school?',
+          rightKey: 'a',
+          rightText: 'a. Yes, it is. That is our school.',
+          explanation: 'Câu hỏi bắt đầu bằng <b>"Is that...?"</b> trả lời theo dạng Yes/No với đại từ <b>it</b> -> <b>"Yes, it is. That is our school."</b>'
+        },
+        {
+          id: 19,
+          domain: 'comm',
+          skillName: 'Giao tiếp Hội thoại: Câu hỏi sở hữu đồ dùng (Do you have...?)',
+          left: '19. Do you have a pencil case?',
+          rightKey: 'e',
+          rightText: 'e. No, I don’t.',
+          explanation: 'Câu hỏi bắt đầu bằng trợ động từ <b>"Do you have...?"</b> thì câu trả lời phủ định là <b>"No, I don’t."</b>'
+        },
+        {
+          id: 20,
+          domain: 'comm',
+          skillName: 'Giao tiếp Hội thoại: Hỏi hoạt động giờ ra chơi',
+          left: '20. What do you do at break time?',
+          rightKey: 'c',
+          rightText: 'c. I play table tennis.',
+          explanation: 'Câu hỏi hoạt động <b>"What do you do at break time?"</b> (Bạn làm gì vào giờ ra chơi?) trả lời bằng hành động cụ thể: <b>"I play table tennis."</b> (Mình chơi bóng bàn).'
+        }
+      ],
+      part5: [
+        {
+          id: 21,
+          num: 1,
+          domain: 'grammar',
+          skillName: 'Cấu trúc Câu hỏi tên (What is your name?)',
+          words: ['name', 'What', 'your', 'is', '?'],
+          correct: 'What is your name?',
+          explanation: 'Trật tự câu hỏi tên chuẩn: Từ để hỏi <b>What</b> + động từ to be <b>is</b> + tính từ sở hữu <b>your</b> + danh từ <b>name</b> + <b>?</b> -> <b>"What is your name?"</b>'
+        },
+        {
+          id: 22,
+          num: 2,
+          domain: 'grammar',
+          skillName: 'Cấu trúc Giới thiệu người (This is my teacher, Mr Long.)',
+          words: ['teacher,', 'This', 'my', 'Mr Long', 'is', '.'],
+          correct: 'This is my teacher, Mr Long.',
+          explanation: 'Mẫu câu giới thiệu người: <b>This is + my teacher, + tên riêng</b> -> <b>"This is my teacher, Mr Long."</b>'
+        },
+        {
+          id: 23,
+          num: 3,
+          domain: 'grammar',
+          skillName: 'Cấu trúc Câu mệnh lệnh (Touch your nose!)',
+          words: ['nose', 'Touch', 'your', '!'],
+          correct: 'Touch your nose!',
+          explanation: 'Câu mệnh lệnh bắt đầu bằng động từ nguyên thể <b>Touch</b> + <b>your nose!</b> -> <b>"Touch your nose!"</b> (Hãy chạm vào mũi của bạn!).'
+        },
+        {
+          id: 24,
+          num: 4,
+          domain: 'grammar',
+          skillName: 'Cấu trúc Câu rủ rê/đề nghị (Let’s go to...)',
+          words: ['go', 'Let’s', 'the', 'to', 'art room', '.'],
+          correct: 'Let’s go to the art room.',
+          explanation: 'Cấu trúc rủ ai đó đi đâu: <b>Let’s + go to + địa điểm</b> -> <b>"Let’s go to the art room."</b> (Chúng ta hãy cùng đến phòng mỹ thuật nhé.).'
+        },
+        {
+          id: 25,
+          num: 5,
+          domain: 'grammar',
+          skillName: 'Trật tự Tính từ chỉ số lượng + Màu sắc + Danh từ',
+          words: ['two', 'I', 'notebooks', 'have', 'green', '.'],
+          correct: 'I have two green notebooks.',
+          explanation: 'Trong tiếng Anh, số lượng (<b>two</b>) và tính từ chỉ màu sắc (<b>green</b>) đứng trước danh từ (<b>notebooks</b>) -> <b>"I have two green notebooks."</b>'
+        }
+      ],
+      part6: [
+        {
+          id: 26,
+          num: 1,
+          domain: 'grammar',
+          skillName: 'Ngữ pháp Đại từ nhân xưng vs Tính từ sở hữu (you -> your)',
+          sentenceTokens: ['Hello,', 'I’m', 'Ben.', 'What’s', 'you', 'name?'],
+          wrongWord: 'you',
+          correctWord: 'your',
+          fullCorrectSentence: 'Hello, I’m Ben. What’s your name?',
+          explanation: 'Trước danh từ <b>"name"</b> phải dùng tính từ sở hữu <b>"your"</b> (của bạn), không dùng đại từ nhân xưng <b>"you"</b>.'
+        },
+        {
+          id: 27,
+          num: 2,
+          domain: 'grammar',
+          skillName: 'Ngữ pháp Đại từ trả lời câu hỏi về người (Is that Ms Binh?)',
+          sentenceTokens: ['Is', 'that', 'Ms Binh?', '–', 'No,', 'it', 'isn’t.'],
+          wrongWord: 'it',
+          correctWord: 'she',
+          fullCorrectSentence: 'Is that Ms Binh? – No, she isn’t.',
+          acceptAlsoOriginal: true,
+          explanation: 'Hỏi về cô Bình (<b>Ms Binh</b> - nữ giới), khi trả lời rõ ràng về người ta dùng đại từ <b>"she"</b> (<b>No, she isn’t.</b>) thay cho <b>"it"</b> (tuy nhiên trong giao tiếp lớp 3 vẫn chấp nhận cả cách nói <i>No, it isn’t</i> chỉ đối tượng được hỏi).'
+        },
+        {
+          id: 28,
+          num: 3,
+          domain: 'grammar',
+          skillName: 'Ngữ pháp Mạo từ a / an trước nguyên âm (a -> an)',
+          sentenceTokens: ['It’s', 'a', 'orange.'],
+          wrongWord: 'a',
+          correctWord: 'an',
+          fullCorrectSentence: 'It’s an orange.',
+          explanation: 'Từ <b>"orange"</b> (quả cam) bắt đầu bằng nguyên âm <b>"o"</b> nên phải dùng mạo từ <b>"an"</b> thay vì <b>"a"</b>.'
+        },
+        {
+          id: 29,
+          num: 4,
+          domain: 'grammar',
+          skillName: 'Ngữ pháp Câu mệnh lệnh lịch sự (may -> please)',
+          sentenceTokens: ['Speak', 'Vietnamese,', 'may!'],
+          wrongWord: 'may!',
+          correctWord: 'please!',
+          fullCorrectSentence: 'Speak Vietnamese, please!',
+          explanation: 'Cuối câu yêu cầu/mệnh lệnh lịch sự trong lớp học ta dùng từ <b>"please!"</b> (làm ơn/xin mời), không dùng trợ động từ <b>"may!"</b>.'
+        },
+        {
+          id: 30,
+          num: 5,
+          domain: 'grammar',
+          skillName: 'Ngữ pháp Sự hòa hợp Chủ ngữ số nhiều & Động từ to be (is -> are)',
+          sentenceTokens: ['What', 'color', 'is', 'your', 'pens?', '–', 'They’re', 'red.'],
+          wrongWord: 'is',
+          correctWord: 'are',
+          fullCorrectSentence: 'What color are your pens? – They’re red.',
+          explanation: 'Danh từ <b>"pens"</b> có đuôi <b>-s</b> (những cái bút mực - số nhiều) nên động từ to be phải chia số nhiều là <b>"are"</b> thay vì <b>"is"</b>.'
+        }
+      ],
+      part7: [
+        {
+          id: 31,
+          num: 1,
+          domain: 'reading',
+          skillName: 'Đọc hiểu Tìm chi tiết số tuổi (Scanning - Numbers)',
+          statement: 'Lucy is nine years old.',
+          correct: 'F',
+          explanation: '<b>Sai (F):</b> Trong đoạn văn câu thứ 2 viết: <i>"I’m <b>eight</b> years old."</i> (Lucy 8 tuổi, không phải 9 tuổi - nine).'
+        },
+        {
+          id: 32,
+          num: 2,
+          domain: 'reading',
+          skillName: 'Đọc hiểu Tìm tính từ miêu tả phòng học (Scanning - Adjectives)',
+          statement: 'Her classroom is big and new.',
+          correct: 'T',
+          explanation: '<b>Đúng (T):</b> Đoạn văn nêu rõ: <i>"This is my classroom. It is <b>big and new</b>."</i>'
+        },
+        {
+          id: 33,
+          num: 3,
+          domain: 'reading',
+          skillName: 'Đọc hiểu Tìm đồ vật và màu sắc (Scanning - Objects)',
+          statement: 'She has a pink school bag on her desk.',
+          correct: 'T',
+          explanation: '<b>Đúng (T):</b> Đoạn văn viết: <i>"On my desk, I have a <b>pink school bag</b>, two red pens and an eraser."</i>'
+        },
+        {
+          id: 34,
+          num: 4,
+          domain: 'reading',
+          skillName: 'Đọc hiểu Đối chiếu hành động giờ ra chơi (Scanning - Activities)',
+          statement: 'At break time, Lucy plays chess in the playground.',
+          correct: 'F',
+          explanation: '<b>Sai (F):</b> Trong bài viết: <i>"At break time, I <b>chat with my friends</b> in the playground."</i> (Lucy trò chuyện với bạn bè chứ không chơi cờ vua - plays chess).'
+        },
+        {
+          id: 35,
+          num: 5,
+          domain: 'reading',
+          skillName: 'Đọc hiểu Tìm thông tin sở thích nhân vật phụ (Scanning - Details)',
+          statement: 'Minh likes playing football at break time.',
+          correct: 'T',
+          explanation: '<b>Đúng (T):</b> Câu cuối đoạn văn khẳng định: <i>"My best friend is Minh. He likes <b>playing football</b> at break time."</i>'
+        }
+      ],
+      part8: [
+        {
+          id: 36,
+          num: 1,
+          domain: 'reading',
+          skillName: 'Đọc hiểu Trả lời câu hỏi về sở thích (What is Nam’s hobby?)',
+          question: 'What is Nam’s hobby?',
+          displayAnswer: 'His hobby is drawing. (hoặc: Drawing)',
+          acceptedAnswers: [
+            'drawing',
+            'his hobby is drawing',
+            'it is drawing',
+            "it's drawing",
+            "nam's hobby is drawing",
+            'nam hobby is drawing'
+          ],
+          explanation: 'Trong đoạn văn, Nam giới thiệu: <i>"My hobby is <b>drawing</b>."</i> Vì vậy sở thích của Nam là vẽ (<b>His hobby is drawing</b>).'
+        },
+        {
+          id: 37,
+          num: 2,
+          domain: 'reading',
+          skillName: 'Đọc hiểu Trả lời câu hỏi về nhân vật (Who is Nam’s friend?)',
+          question: 'Who is Nam’s friend?',
+          displayAnswer: 'Mai is Nam’s friend. (hoặc: Mai)',
+          acceptedAnswers: [
+            'mai',
+            "mai is nam's friend",
+            'mai is nam friend',
+            'she is mai',
+            "she's mai",
+            'her name is mai',
+            'it is mai'
+          ],
+          explanation: 'Câu thứ 4 của bài đọc viết: <i>"Today, I go to the art room with my friend, <b>Mai</b>."</i> Bạn của Nam là <b>Mai</b>.'
+        },
+        {
+          id: 38,
+          num: 3,
+          domain: 'reading',
+          skillName: 'Đọc hiểu Trả lời câu hỏi sở thích của Mai (What is Mai’s hobby?)',
+          question: 'What is Mai’s hobby?',
+          displayAnswer: 'Her hobby is painting. (hoặc: Painting)',
+          acceptedAnswers: [
+            'painting',
+            'her hobby is painting',
+            'it is painting',
+            "it's painting",
+            "mai's hobby is painting",
+            'mai hobby is painting'
+          ],
+          explanation: 'Đoạn văn viết: <i>"<b>Mai’s hobby is painting</b>."</i> Sở thích của Mai là tô màu/vẽ tranh (<b>painting</b>).'
+        },
+        {
+          id: 39,
+          num: 4,
+          domain: 'reading',
+          skillName: 'Đọc hiểu Câu hỏi Yes/No kiểm tra tính chất (Is their school library new?)',
+          question: 'Is their school library new?',
+          displayAnswer: 'No, it isn’t. (hoặc: No, it is old)',
+          acceptedAnswers: [
+            'no',
+            "no, it isn't",
+            'no it isnt',
+            "no it isn't",
+            'no, it is not',
+            'no it is not',
+            'no, it is old',
+            "no, it's old",
+            'it is old'
+          ],
+          explanation: 'Đoạn văn miêu tả thư viện: <i>"It is <b>old</b> but very large."</i> (Thư viện cũ chứ không mới). Do đó câu trả lời là <b>No, it isn’t</b>.'
+        },
+        {
+          id: 40,
+          num: 5,
+          domain: 'reading',
+          skillName: 'Đọc hiểu Câu hỏi về màu sắc (What colour is Nam’s favourite book?)',
+          question: 'What colour is Nam’s favourite book?',
+          displayAnswer: 'It is blue and yellow. (hoặc: Blue and yellow)',
+          acceptedAnswers: [
+            'blue and yellow',
+            'it is blue and yellow',
+            "it's blue and yellow",
+            "nam's favourite book is blue and yellow",
+            'his favourite book is blue and yellow',
+            'yellow and blue'
+          ],
+          explanation: 'Câu cuối cùng của bài đọc nêu rõ: <i>"My favourite book is <b>blue and yellow</b>."</i> (Quyển sách yêu thích của Nam có màu xanh dương và vàng).'
+        }
+      ]
+    };
+
+    /* =========================================================================
+       3. TRẠNG THÁI BÀI LÀM CỦA HỌC SINH (STATE)
+       ========================================================================= */
+    let isSubmitted = false;
+    let timerSeconds = 40 * 60;
+    let timerInterval = null;
+
+    // Lưu trữ câu trả lời của học sinh cho cả 40 câu
+    const studentState = {
+      part1: {}, // { 1: 'fine', ... }
+      part1Shuffled: {}, // Lưu thứ tự A,B,C,D đã xáo trộn để giữ nguyên khi review
+      part2: {}, // { 6: [index1, index2...], ... }
+      part3: {}, // { 11: 'years', ... }
+      selectedWordBank: null,
+      part4: {}, // { 16: 'b', ... }
+      selectedMatchLeft: null,
+      part4RightShuffled: [],
+      part5: {}, // { 21: [wordIndex1, ...], ... }
+      part5WordsShuffled: {},
+      part6: {}, // { 26: { wrongWord: 'you', fixWord: 'your' }, ... }
+      part7: {}, // { 31: 'F', ... }
+      part8: {}, // { 36: '...', ... }
+      rootCauseSelfReflection: {} // Học sinh tự chọn lý do sai trong báo cáo
+    };
+
+    /* =========================================================================
+       4. KHỞI TẠO & RENDER GIAO DIỆN 8 PHẦN BÀI TẬP
+       ========================================================================= */
+    function initExam() {
+      isSubmitted = false;
+      timerSeconds = 40 * 60;
+
+      // Xáo trộn sẵn các lựa chọn cho Phần I, IV, V
+      EXAM_DATA.part1.forEach(q => {
+        studentState.part1Shuffled[q.id] = shuffleArray(q.options);
+        studentState.part1[q.id] = null;
+      });
+
+      EXAM_DATA.part2.forEach(q => {
+        studentState.part2[q.id] = [];
+      });
+
+      EXAM_DATA.part3.forEach(q => {
+        studentState.part3[q.id] = '';
+      });
+      studentState.selectedWordBank = null;
+
+      EXAM_DATA.part4.forEach(q => {
+        studentState.part4[q.id] = null;
+      });
+      studentState.selectedMatchLeft = null;
+      studentState.part4RightShuffled = shuffleArray(
+        EXAM_DATA.part4.map(item => ({ key: item.rightKey, text: item.rightText }))
+      );
+
+      EXAM_DATA.part5.forEach(q => {
+        studentState.part5WordsShuffled[q.id] = shuffleArray(q.words);
+        studentState.part5[q.id] = [];
+      });
+
+      EXAM_DATA.part6.forEach(q => {
+        studentState.part6[q.id] = { wrongWord: '', fixWord: '' };
+      });
+
+      EXAM_DATA.part7.forEach(q => {
+        studentState.part7[q.id] = null;
+      });
+
+      EXAM_DATA.part8.forEach(q => {
+        studentState.part8[q.id] = '';
+      });
+
+      renderAllParts();
+      updateProgress();
+      startTimer();
+    }
+
+    function startTimer() {
+      clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        if (isSubmitted) {
+          clearInterval(timerInterval);
+          return;
+        }
+        timerSeconds--;
+        if (timerSeconds <= 0) {
+          timerSeconds = 0;
+          updateTimerDisplay();
+          clearInterval(timerInterval);
+          showToast('Đã hết thời gian 40 phút! Hệ thống tự động nộp bài.', '⏰');
+          handleSubmitExam(true);
+          return;
+        }
+        updateTimerDisplay();
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const mins = Math.floor(timerSeconds / 60);
+      const secs = timerSeconds % 60;
+      document.getElementById('timerDisplay').textContent =
+        `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    }
+
+    function renderAllParts() {
+      renderPart1();
+      renderPart2();
+      renderPart3();
+      renderPart4();
+      renderPart5();
+      renderPart6();
+      renderPart7();
+      renderPart8();
+    }
+
+    /* --- RENDER PHẦN I: ODD ONE OUT --- */
+    function renderPart1() {
+      const container = document.getElementById('part1Questions');
+      const labels = ['A', 'B', 'C', 'D'];
+      container.innerHTML = EXAM_DATA.part1.map(q => {
+        const opts = studentState.part1Shuffled[q.id];
+        const chosen = studentState.part1[q.id];
+        return `
+          <div id="q-card-${q.id}" class="p-4 rounded-2xl bg-slate-50/90 border-2 border-slate-200 transition">
+            <div class="font-extrabold text-sky-900 mb-3 flex items-center justify-between">
+              <span>Câu ${q.id}: Chọn từ khác loại</span>
+              <span id="badge-${q.id}" class="hidden text-xs px-2.5 py-0.5 rounded-full font-black"></span>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5">
+              ${opts.map((opt, idx) => {
+                const isSelected = chosen === opt;
+                return `
+                  <button
+                    type="button"
+                    onclick="selectPart1(${q.id}, '${opt.replace(/'/g, "\\'")}')"
+                    class="tile-btn px-3.5 py-2.5 rounded-xl border-2 text-left font-bold text-sm sm:text-base flex items-center gap-2 ${
+                      isSelected
+                        ? 'bg-sky-600 text-white border-sky-700 shadow-md'
+                        : 'bg-white hover:bg-sky-50 text-slate-800 border-slate-200'
+                    }"
+                  >
+                    <span class="w-6 h-6 rounded-lg flex items-center justify-center text-xs font-black ${
+                      isSelected ? 'bg-white text-sky-700' : 'bg-sky-100 text-sky-800'
+                    }">${labels[idx]}</span>
+                    <span>${opt}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+            <div id="explain-${q.id}" class="hidden mt-3 p-3 rounded-xl text-xs sm:text-sm"></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function selectPart1(qId, opt) {
+      if (isSubmitted) return;
+      playClickSound();
+      studentState.part1[qId] = opt;
+      renderPart1();
+      updateProgress();
+    }
+
+    /* --- RENDER PHẦN II: UNSCRAMBLE LETTERS --- */
+    function renderPart2() {
+      const container = document.getElementById('part2Questions');
+      container.innerHTML = EXAM_DATA.part2.map(q => {
+        const chosenIndices = studentState.part2[q.id] || [];
+        const formedWord = chosenIndices.map(i => q.letters[i]).join('');
+
+        return `
+          <div id="q-card-${q.id}" class="p-4 rounded-2xl bg-amber-50/70 border-2 border-amber-200/80 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div class="font-extrabold text-amber-950">
+                Câu ${q.id} (${q.num}): <span class="text-amber-700 font-black tracking-widest ml-1">${q.letters.join(' / ')}</span>
+              </div>
+              <span id="badge-${q.id}" class="hidden text-xs px-2.5 py-0.5 rounded-full font-black"></span>
+            </div>
+
+            <!-- Khung từ đang ghép -->
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <div class="min-w-[180px] min-h-[44px] px-4 py-2 rounded-xl bg-white border-2 border-dashed border-amber-400 flex items-center gap-1 font-black text-lg tracking-widest text-amber-900">
+                ${formedWord ? formedWord : '<span class="text-slate-400 text-xs font-semibold tracking-normal">Bấm các chữ cái bên dưới để ghép từ...</span>'}
+              </div>
+              ${!isSubmitted ? `
+                <button type="button" onclick="backspacePart2(${q.id})" class="px-3 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-xs border border-amber-300">
+                  ⌫ Xóa 1 chữ
+                </button>
+                <button type="button" onclick="clearPart2(${q.id})" class="px-3 py-2 rounded-xl bg-white hover:bg-slate-100 text-slate-600 font-bold text-xs border border-slate-300">
+                  ↺ Làm lại
+                </button>
+              ` : ''}
+            </div>
+
+            <!-- Các thẻ chữ cái để bấm chọn -->
+            <div class="flex flex-wrap gap-2">
+              ${q.letters.map((char, idx) => {
+                const used = chosenIndices.includes(idx);
+                return `
+                  <button
+                    type="button"
+                    ${used || isSubmitted ? 'disabled' : ''}
+                    onclick="pickLetterPart2(${q.id}, ${idx})"
+                    class="tile-btn w-10 h-10 sm:w-11 sm:h-11 rounded-xl font-black text-base sm:text-lg border-2 flex items-center justify-center ${
+                      used
+                        ? 'bg-slate-200 text-slate-400 border-slate-300 opacity-50 cursor-not-allowed'
+                        : 'bg-white hover:bg-amber-100 text-amber-900 border-amber-400 shadow-sm'
+                    }"
+                  >
+                    ${char}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <div id="explain-${q.id}" class="hidden mt-3 p-3 rounded-xl text-xs sm:text-sm"></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function pickLetterPart2(qId, letterIdx) {
+      if (isSubmitted) return;
+      if (!studentState.part2[qId].includes(letterIdx)) {
+        playClickSound();
+        studentState.part2[qId].push(letterIdx);
+        renderPart2();
+        updateProgress();
+      }
+    }
+
+    function backspacePart2(qId) {
+      if (isSubmitted) return;
+      playClickSound();
+      studentState.part2[qId].pop();
+      renderPart2();
+      updateProgress();
+    }
+
+    function clearPart2(qId) {
+      if (isSubmitted) return;
+      playClickSound();
+      studentState.part2[qId] = [];
+      renderPart2();
+      updateProgress();
+    }
+
+    /* --- RENDER PHẦN III: READ AND COMPLETE (WORD BANK) --- */
+    const WORD_BANK = ['an', 'May', 'colour', 'plays', 'years'];
+
+    function renderPart3() {
+      // Render Word Bank
+      const wbContainer = document.getElementById('wordBankContainer');
+      const usedWords = Object.values(studentState.part3).filter(Boolean);
+
+      wbContainer.innerHTML = WORD_BANK.map(w => {
+        const isUsed = usedWords.includes(w);
+        const isSelected = studentState.selectedWordBank === w;
+        return `
+          <button
+            type="button"
+            onclick="selectWordFromBank('${w}')"
+            class="tile-btn px-3.5 py-1.5 rounded-xl font-black text-sm sm:text-base border-2 transition ${
+              isSelected
+                ? 'bg-emerald-600 text-white border-emerald-800 ring-2 ring-emerald-300 scale-105'
+                : isUsed
+                  ? 'bg-emerald-100/60 text-emerald-700/60 border-emerald-200 line-through'
+                  : 'bg-white hover:bg-emerald-100 text-emerald-900 border-emerald-400 shadow-sm'
+            }"
+          >
+            ${w}
+          </button>
+        `;
+      }).join('');
+
+      // Render 5 câu hỏi
+      const qContainer = document.getElementById('part3Questions');
+      qContainer.innerHTML = EXAM_DATA.part3.map(q => {
+        const val = studentState.part3[q.id] || '';
+        return `
+          <div id="q-card-${q.id}" class="p-4 rounded-2xl bg-emerald-50/60 border-2 border-emerald-200/80 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="text-base sm:text-lg font-bold text-slate-800 flex flex-wrap items-center gap-2">
+                <span class="text-emerald-800 font-black">Câu ${q.id} (${q.num}):</span>
+                ${q.before ? `<span>${q.before}</span>` : ''}
+                <button
+                  type="button"
+                  onclick="placeWordToBlank(${q.id})"
+                  class="min-w-[110px] px-3 py-1 rounded-xl border-2 font-black text-center transition ${
+                    val
+                      ? 'bg-emerald-600 text-white border-emerald-700 shadow-sm'
+                      : studentState.selectedWordBank
+                        ? 'bg-amber-100 border-amber-400 text-amber-900 animate-pulse'
+                        : 'bg-white border-dashed border-emerald-400 text-slate-400'
+                  }"
+                >
+                  ${val || '___ bấm điền ___'}
+                </button>
+                <span>${q.after}</span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                ${val && !isSubmitted ? `
+                  <button type="button" onclick="clearPart3Blank(${q.id})" class="text-xs px-2.5 py-1 rounded-lg bg-white border border-slate-300 text-slate-600 hover:bg-slate-100 font-bold">
+                    ✕ Xóa từ
+                  </button>
+                ` : ''}
+                <span id="badge-${q.id}" class="hidden text-xs px-2.5 py-0.5 rounded-full font-black"></span>
+              </div>
+            </div>
+            <div id="explain-${q.id}" class="hidden mt-3 p-3 rounded-xl text-xs sm:text-sm"></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function selectWordFromBank(word) {
+      if (isSubmitted) return;
+      playClickSound();
+      studentState.selectedWordBank = studentState.selectedWordBank === word ? null : word;
+      renderPart3();
+    }
+
+    function placeWordToBlank(qId) {
+      if (isSubmitted) return;
+      if (studentState.selectedWordBank) {
+        playClickSound();
+        // Nếu từ này đang nằm ở ô khác thì gỡ ra trước
+        Object.keys(studentState.part3).forEach(k => {
+          if (studentState.part3[k] === studentState.selectedWordBank) {
+            studentState.part3[k] = '';
+          }
+        });
+        studentState.part3[qId] = studentState.selectedWordBank;
+        studentState.selectedWordBank = null;
+        renderPart3();
+        updateProgress();
+      } else if (studentState.part3[qId]) {
+        // Nếu bấm vào ô đã có từ mà chưa chọn từ mới -> xóa từ đó
+        clearPart3Blank(qId);
+      } else {
+        showToast('Con hãy bấm chọn 1 từ ở hộp "Từ cho sẵn" phía trên trước nhé!', '💡');
+      }
+    }
+
+    function clearPart3Blank(qId) {
+      if (isSubmitted) return;
+      playClickSound();
+      studentState.part3[qId] = '';
+      renderPart3();
+      updateProgress();
+    }
+
+    /* --- RENDER PHẦN IV: READ AND MATCH --- */
+    function renderPart4() {
+      const container = document.getElementById('part4Questions');
+      const colors = ['bg-sky-100 border-sky-400 text-sky-900', 'bg-amber-100 border-amber-400 text-amber-900', 'bg-emerald-100 border-emerald-400 text-emerald-900', 'bg-pink-100 border-pink-400 text-pink-900', 'bg-indigo-100 border-indigo-400 text-indigo-900'];
+
+      container.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Cột A -->
+          <div class="space-y-3">
+            <div class="font-black text-purple-900 text-sm uppercase tracking-wider bg-purple-100 px-3 py-1.5 rounded-xl">Cột A (Câu hỏi)</div>
+            ${EXAM_DATA.part4.map((item, idx) => {
+              const matchedKey = studentState.part4[item.id];
+              const isSelected = studentState.selectedMatchLeft === item.id;
+              const pairColor = matchedKey ? colors[idx % colors.length] : '';
+              return `
+                <div id="q-card-${item.id}" class="rounded-2xl border-2 p-3 transition ${
+                  isSelected
+                    ? 'border-purple-600 bg-purple-100 ring-2 ring-purple-300'
+                    : matchedKey
+                      ? pairColor
+                      : 'bg-white border-slate-200 hover:border-purple-300'
+                }">
+                  <div class="flex items-center justify-between gap-2">
+                    <button
+                      type="button"
+                      onclick="selectMatchLeft(${item.id})"
+                      class="text-left font-extrabold text-sm sm:text-base flex-1"
+                    >
+                      ${item.left}
+                    </button>
+                    <div class="flex items-center gap-1.5">
+                      ${matchedKey ? `
+                        <span class="px-2.5 py-1 rounded-lg bg-purple-700 text-white font-black text-xs">
+                          Nối với (${matchedKey})
+                        </span>
+                        ${!isSubmitted ? `
+                          <button type="button" onclick="unmatchItem(${item.id})" class="w-6 h-6 rounded-full bg-white/80 hover:bg-white text-rose-600 font-black text-xs flex items-center justify-center" title="Hủy nối">✕</button>
+                        ` : ''}
+                      ` : '<span class="text-xs text-slate-400 font-bold">Chưa nối</span>'}
+                      <span id="badge-${item.id}" class="hidden text-xs px-2 py-0.5 rounded-full font-black"></span>
+                    </div>
+                  </div>
+                  <div id="explain-${item.id}" class="hidden mt-2.5 p-2.5 rounded-xl text-xs"></div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+
+          <!-- Cột B -->
+          <div class="space-y-3">
+            <div class="font-black text-purple-900 text-sm uppercase tracking-wider bg-purple-100 px-3 py-1.5 rounded-xl">Cột B (Câu trả lời)</div>
+            ${studentState.part4RightShuffled.map(rItem => {
+              // Tìm xem rItem.key đã được nối với câu nào ở Cột A chưa
+              const matchedLeftId = Object.keys(studentState.part4).find(k => studentState.part4[k] === rItem.key);
+              const leftIdx = matchedLeftId ? EXAM_DATA.part4.findIndex(x => x.id === Number(matchedLeftId)) : -1;
+              const pairColor = leftIdx >= 0 ? colors[leftIdx % colors.length] : '';
+
+              return `
+                <button
+                  type="button"
+                  onclick="selectMatchRight('${rItem.key}')"
+                  class="w-full text-left p-3.5 rounded-2xl border-2 font-extrabold text-sm sm:text-base transition flex items-center justify-between gap-2 ${
+                    matchedLeftId
+                      ? pairColor
+                      : studentState.selectedMatchLeft
+                        ? 'bg-white hover:bg-purple-50 border-purple-300 cursor-pointer shadow-sm'
+                        : 'bg-white border-slate-200 hover:border-purple-300'
+                  }"
+                >
+                  <span>${rItem.text}</span>
+                  ${matchedLeftId ? `<span class="px-2 py-0.5 rounded-lg bg-slate-800 text-white text-xs font-black">Câu ${matchedLeftId}</span>` : ''}
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function selectMatchLeft(leftId) {
+      if (isSubmitted) return;
+      playClickSound();
+      studentState.selectedMatchLeft = studentState.selectedMatchLeft === leftId ? null : leftId;
+      renderPart4();
+    }
+
+    function selectMatchRight(rightKey) {
+      if (isSubmitted) return;
+      if (!studentState.selectedMatchLeft) {
+        showToast('Con hãy bấm chọn 1 câu ở Cột A bên trái trước nhé!', '👈');
+        return;
+      }
+      playClickSound();
+      // Gỡ nếu rightKey đang nối với câu khác
+      Object.keys(studentState.part4).forEach(k => {
+        if (studentState.part4[k] === rightKey) {
+          studentState.part4[k] = null;
+        }
+      });
+      studentState.part4[studentState.selectedMatchLeft] = rightKey;
+      studentState.selectedMatchLeft = null;
+      renderPart4();
+      updateProgress();
+    }
+
+    function unmatchItem(leftId) {
+      if (isSubmitted) return;
+      playClickSound();
+      studentState.part4[leftId] = null;
+      renderPart4();
+      updateProgress();
+    }
+
+    /* --- RENDER PHẦN V: REORDER THE WORDS --- */
+    function renderPart5() {
+      const container = document.getElementById('part5Questions');
+      container.innerHTML = EXAM_DATA.part5.map(q => {
+        const shuffledWords = studentState.part5WordsShuffled[q.id];
+        const chosenIndices = studentState.part5[q.id] || [];
+        const builtSentence = formatBuiltSentence(chosenIndices.map(i => shuffledWords[i]));
+
+        return `
+          <div id="q-card-${q.id}" class="p-4 rounded-2xl bg-pink-50/70 border-2 border-pink-200/80 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <div class="font-extrabold text-pink-950">
+                Câu ${q.id} (${q.num}): <span class="text-slate-600 font-bold text-sm ml-1">${q.words.join(' / ')}</span>
+              </div>
+              <span id="badge-${q.id}" class="hidden text-xs px-2.5 py-0.5 rounded-full font-black"></span>
+            </div>
+
+            <!-- Khung câu đã xếp -->
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <div class="flex-1 min-w-[240px] min-h-[46px] px-4 py-2 rounded-xl bg-white border-2 border-dashed border-pink-400 flex flex-wrap items-center gap-1.5 font-extrabold text-base text-pink-950">
+                ${chosenIndices.length > 0
+                  ? chosenIndices.map((wIdx, orderPos) => `
+                      <span
+                        onclick="removeWordPart5(${q.id}, ${orderPos})"
+                        title="Bấm để bỏ từ này"
+                        class="cursor-pointer px-2.5 py-1 rounded-lg bg-pink-600 text-white text-sm font-bold shadow-sm hover:bg-pink-700"
+                      >${shuffledWords[wIdx]}</span>
+                    `).join('')
+                  : '<span class="text-slate-400 text-xs font-semibold">Bấm chọn các thẻ từ bên dưới để xếp thành câu hoàn chỉnh...</span>'
+                }
+              </div>
+              ${!isSubmitted ? `
+                <button type="button" onclick="clearPart5(${q.id})" class="px-3 py-2 rounded-xl bg-white hover:bg-slate-100 text-slate-600 font-bold text-xs border border-slate-300">
+                  ↺ Xếp lại
+                </button>
+              ` : ''}
+            </div>
+
+            <!-- Các thẻ từ để chọn -->
+            <div class="flex flex-wrap gap-2">
+              ${shuffledWords.map((word, idx) => {
+                const used = chosenIndices.includes(idx);
+                return `
+                  <button
+                    type="button"
+                    ${used || isSubmitted ? 'disabled' : ''}
+                    onclick="pickWordPart5(${q.id}, ${idx})"
+                    class="tile-btn px-3.5 py-2 rounded-xl font-extrabold text-sm sm:text-base border-2 ${
+                      used
+                        ? 'bg-slate-200 text-slate-400 border-slate-300 opacity-50 cursor-not-allowed'
+                        : 'bg-white hover:bg-pink-100 text-pink-950 border-pink-300 shadow-sm'
+                    }"
+                  >
+                    ${word}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <div id="explain-${q.id}" class="hidden mt-3 p-3 rounded-xl text-xs sm:text-sm"></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function formatBuiltSentence(wordArr) {
+      if (!wordArr || wordArr.length === 0) return '';
+      return wordArr
+        .join(' ')
+        .replace(/\s+([?.!,])/g, '$1')
+        .trim();
+    }
+
+    function pickWordPart5(qId, wordIdx) {
+      if (isSubmitted) return;
+      if (!studentState.part5[qId].includes(wordIdx)) {
+        playClickSound();
+        studentState.part5[qId].push(wordIdx);
+        renderPart5();
+        updateProgress();
+      }
+    }
+
+    function removeWordPart5(qId, orderPos) {
+      if (isSubmitted) return;
+      playClickSound();
+      studentState.part5[qId].splice(orderPos, 1);
+      renderPart5();
+      updateProgress();
+    }
+
+    function clearPart5(qId) {
+      if (isSubmitted) return;
+      playClickSound();
+      studentState.part5[qId] = [];
+      renderPart5();
+      updateProgress();
+    }
+
+    /* --- RENDER PHẦN VI: FIND THE MISTAKE & CORRECT IT --- */
+    function renderPart6() {
+      const container = document.getElementById('part6Questions');
+      container.innerHTML = EXAM_DATA.part6.map(q => {
+        const ansObj = studentState.part6[q.id];
+        return `
+          <div id="q-card-${q.id}" class="p-4 rounded-2xl bg-rose-50/70 border-2 border-rose-200/80 transition">
+            <div class="flex items-center justify-between mb-2.5">
+              <span class="font-extrabold text-rose-950">Câu ${q.id} (${q.num}): Bấm vào từ bị sai trong câu và gõ từ sửa đúng</span>
+              <span id="badge-${q.id}" class="hidden text-xs px-2.5 py-0.5 rounded-full font-black"></span>
+            </div>
+
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+              <!-- Câu gốc tách từng từ bấm chọn -->
+              <div class="flex flex-wrap items-center gap-1.5 bg-white p-3 rounded-xl border border-rose-200 flex-1">
+                ${q.sentenceTokens.map(tok => {
+                  const isPicked = ansObj.wrongWord === tok;
+                  return `
+                    <button
+                      type="button"
+                      onclick="pickMistakeToken(${q.id}, '${tok.replace(/'/g, "\\'")}')"
+                      class="px-2.5 py-1 rounded-lg font-extrabold text-sm sm:text-base transition ${
+                        isPicked
+                          ? 'bg-rose-600 text-white ring-2 ring-rose-300 shadow'
+                          : 'hover:bg-rose-100 text-slate-800'
+                      }"
+                    >
+                      ${tok}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+
+              <!-- Ô nhập từ sửa đúng bên cạnh -->
+              <div class="flex items-center gap-2 bg-white px-3 py-2 rounded-xl border-2 border-rose-300 w-full md:w-72">
+                <span class="text-xs font-black text-rose-700 whitespace-nowrap">Sửa thành:</span>
+                <input
+                  type="text"
+                  value="${ansObj.fixWord.replace(/"/g, '&quot;')}"
+                  ${isSubmitted ? 'disabled' : ''}
+                  oninput="updateMistakeFix(${q.id}, this.value)"
+                  placeholder="Gõ từ đúng..."
+                  class="w-full text-sm sm:text-base font-extrabold text-emerald-800 focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div id="explain-${q.id}" class="hidden mt-3 p-3 rounded-xl text-xs sm:text-sm"></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function pickMistakeToken(qId, tok) {
+      if (isSubmitted) return;
+      playClickSound();
+      studentState.part6[qId].wrongWord = tok;
+      renderPart6();
+      updateProgress();
+    }
+
+    function updateMistakeFix(qId, val) {
+      if (isSubmitted) return;
+      studentState.part6[qId].fixWord = val;
+      updateProgress();
+    }
+
+    /* --- RENDER PHẦN VII: READING TRUE / FALSE --- */
+    function renderPart7() {
+      const container = document.getElementById('part7Questions');
+      container.innerHTML = EXAM_DATA.part7.map(q => {
+        const chosen = studentState.part7[q.id];
+        return `
+          <div id="q-card-${q.id}" class="p-4 rounded-2xl bg-cyan-50/70 border-2 border-cyan-200/80 transition">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="font-bold text-slate-800 text-sm sm:text-base">
+                <span class="text-cyan-800 font-black">Câu ${q.id} (${q.num}):</span> ${q.statement}
+              </div>
+
+              <div class="flex items-center gap-2 flex-shrink-0">
+                <button
+                  type="button"
+                  onclick="selectPart7(${q.id}, 'T')"
+                  class="tile-btn px-4 py-2 rounded-xl font-black text-sm border-2 ${
+                    chosen === 'T'
+                      ? 'bg-emerald-600 text-white border-emerald-700 shadow'
+                      : 'bg-white hover:bg-emerald-50 text-emerald-800 border-emerald-300'
+                  }"
+                >
+                  T (True)
+                </button>
+                <button
+                  type="button"
+                  onclick="selectPart7(${q.id}, 'F')"
+                  class="tile-btn px-4 py-2 rounded-xl font-black text-sm border-2 ${
+                    chosen === 'F'
+                      ? 'bg-rose-600 text-white border-rose-700 shadow'
+                      : 'bg-white hover:bg-rose-50 text-rose-800 border-rose-300'
+                  }"
+                >
+                  F (False)
+                </button>
+                <span id="badge-${q.id}" class="hidden text-xs px-2 py-0.5 rounded-full font-black"></span>
+              </div>
+            </div>
+            <div id="explain-${q.id}" class="hidden mt-3 p-3 rounded-xl text-xs sm:text-sm"></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function selectPart7(qId, val) {
+      if (isSubmitted) return;
+      playClickSound();
+      studentState.part7[qId] = val;
+      renderPart7();
+      updateProgress();
+    }
+
+    /* --- RENDER PHẦN VIII: READING ANSWER QUESTIONS --- */
+    function renderPart8() {
+      const container = document.getElementById('part8Questions');
+      container.innerHTML = EXAM_DATA.part8.map(q => {
+        const val = studentState.part8[q.id] || '';
+        return `
+          <div id="q-card-${q.id}" class="p-4 rounded-2xl bg-indigo-50/70 border-2 border-indigo-200/80 transition">
+            <div class="flex items-center justify-between mb-2">
+              <label class="font-extrabold text-indigo-950 text-sm sm:text-base">
+                Câu ${q.id} (${q.num}): ${q.question}
+              </label>
+              <span id="badge-${q.id}" class="hidden text-xs px-2.5 py-0.5 rounded-full font-black"></span>
+            </div>
+            <input
+              type="text"
+              value="${val.replace(/"/g, '&quot;')}"
+              ${isSubmitted ? 'disabled' : ''}
+              oninput="updatePart8(${q.id}, this.value)"
+              placeholder="Nhập câu trả lời tiếng Anh của con..."
+              class="w-full px-4 py-2.5 rounded-xl bg-white border-2 border-indigo-200 focus:border-indigo-500 focus:outline-none font-bold text-slate-800 text-sm sm:text-base"
+            />
+            <div id="explain-${q.id}" class="hidden mt-3 p-3 rounded-xl text-xs sm:text-sm"></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function updatePart8(qId, val) {
+      if (isSubmitted) return;
+      studentState.part8[qId] = val;
+      updateProgress();
+    }
+
+    /* =========================================================================
+       5. CẬP NHẬT TIẾN ĐỘ LÀM BÀI
+       ========================================================================= */
+    function updateProgress() {
+      let answered = 0;
+      EXAM_DATA.part1.forEach(q => { if (studentState.part1[q.id]) answered++; });
+      EXAM_DATA.part2.forEach(q => { if (studentState.part2[q.id]?.length > 0) answered++; });
+      EXAM_DATA.part3.forEach(q => { if (studentState.part3[q.id]?.trim()) answered++; });
+      EXAM_DATA.part4.forEach(q => { if (studentState.part4[q.id]) answered++; });
+      EXAM_DATA.part5.forEach(q => { if (studentState.part5[q.id]?.length > 0) answered++; });
+      EXAM_DATA.part6.forEach(q => { if (studentState.part6[q.id]?.wrongWord || studentState.part6[q.id]?.fixWord?.trim()) answered++; });
+      EXAM_DATA.part7.forEach(q => { if (studentState.part7[q.id]) answered++; });
+      EXAM_DATA.part8.forEach(q => { if (studentState.part8[q.id]?.trim()) answered++; });
+
+      document.getElementById('progressText').textContent = `${answered} / 40 câu`;
+      document.getElementById('progressBar').style.width = `${(answered / 40) * 100}%`;
+    }
+
+    /* =========================================================================
+       6. HỆ THỐNG CHẤM ĐIỂM, MA TRẬN KIẾN THỨC & PHÂN TÍCH NĂNG LỰC 4 BƯỚC
+       ========================================================================= */
+    let gradingResults = []; // Lưu chi tiết kết quả chấm của cả 40 câu
+
+    function handleSubmitExam(autoSubmit = false) {
+      if (isSubmitted) {
+        openReportModal();
+        return;
+      }
+
+      const nameVal = document.getElementById('studentNameInput').value.trim();
+      if (!autoSubmit && !nameVal) {
+        showToast('Con hãy nhập Họ và Tên ở đầu trang trước khi nộp bài nhé!', '✏️');
+        const inputEl = document.getElementById('studentNameInput');
+        inputEl.focus();
+        inputEl.classList.add('shake');
+        setTimeout(() => inputEl.classList.remove('shake'), 500);
+        return;
+      }
+
+      isSubmitted = true;
+      clearInterval(timerInterval);
+      gradingResults = [];
+
+      // --- CHẤM PHẦN I (1-5) ---
+      EXAM_DATA.part1.forEach(q => {
+        const userAns = studentState.part1[q.id] || '(Chưa chọn)';
+        const isCorrect = normalizeText(userAns) === normalizeText(q.correct);
+        gradingResults.push({
+          id: q.id,
+          part: 'Phần I (Odd one out)',
+          domain: q.domain,
+          skillName: q.skillName,
+          isCorrect,
+          userAnswerDisplay: userAns,
+          correctAnswerDisplay: q.correct,
+          explanation: q.explanation
+        });
+      });
+
+      // --- CHẤM PHẦN II (6-10) ---
+      EXAM_DATA.part2.forEach(q => {
+        const indices = studentState.part2[q.id] || [];
+        const userWord = indices.map(i => q.letters[i]).join('');
+        const isCorrect = normalizeText(userWord) === normalizeText(q.correct);
+        gradingResults.push({
+          id: q.id,
+          part: 'Phần II (Unscramble)',
+          domain: q.domain,
+          skillName: q.skillName,
+          isCorrect,
+          userAnswerDisplay: userWord || '(Chưa ghép từ)',
+          correctAnswerDisplay: q.correct,
+          explanation: q.explanation
+        });
+      });
+
+      // --- CHẤM PHẦN III (11-15) ---
+      EXAM_DATA.part3.forEach(q => {
+        const userWord = studentState.part3[q.id] || '';
+        const isCorrect = normalizeText(userWord) === normalizeText(q.correct);
+        gradingResults.push({
+          id: q.id,
+          part: 'Phần III (Gap Fill)',
+          domain: q.domain,
+          skillName: q.skillName,
+          isCorrect,
+          userAnswerDisplay: userWord || '(Chưa điền)',
+          correctAnswerDisplay: q.correct,
+          explanation: q.explanation
+        });
+      });
+
+      // --- CHẤM PHẦN IV (16-20) ---
+      EXAM_DATA.part4.forEach(q => {
+        const userKey = studentState.part4[q.id];
+        const isCorrect = userKey === q.rightKey;
+        const matchedObj = EXAM_DATA.part4.find(x => x.rightKey === userKey);
+        gradingResults.push({
+          id: q.id,
+          part: 'Phần IV (Matching)',
+          domain: q.domain,
+          skillName: q.skillName,
+          isCorrect,
+          userAnswerDisplay: matchedObj ? matchedObj.rightText : '(Chưa nối)',
+          correctAnswerDisplay: q.rightText,
+          explanation: q.explanation
+        });
+      });
+
+      // --- CHẤM PHẦN V (21-25) ---
+      EXAM_DATA.part5.forEach(q => {
+        const shuffled = studentState.part5WordsShuffled[q.id];
+        const indices = studentState.part5[q.id] || [];
+        const built = formatBuiltSentence(indices.map(i => shuffled[i]));
+        const isCorrect = normalizeText(built) === normalizeText(q.correct);
+        gradingResults.push({
+          id: q.id,
+          part: 'Phần V (Reorder Words)',
+          domain: q.domain,
+          skillName: q.skillName,
+          isCorrect,
+          userAnswerDisplay: built || '(Chưa xếp câu)',
+          correctAnswerDisplay: q.correct,
+          explanation: q.explanation
+        });
+      });
+
+      // --- CHẤM PHẦN VI (26-30) ---
+      EXAM_DATA.part6.forEach(q => {
+        const ans = studentState.part6[q.id] || { wrongWord: '', fixWord: '' };
+        const cleanPicked = normalizeText(ans.wrongWord).replace(/[!?,]/g, '');
+        const cleanExpectedWrong = normalizeText(q.wrongWord).replace(/[!?,]/g, '');
+        const cleanFix = normalizeText(ans.fixWord).replace(/[!?,]/g, '');
+        const cleanExpectedFix = normalizeText(q.correctWord).replace(/[!?,]/g, '');
+
+        let isCorrect = (cleanPicked === cleanExpectedWrong && cleanFix === cleanExpectedFix);
+        // Hỗ trợ riêng câu 27 nếu học sinh nhận biết được câu gốc không lỗi hoặc sửa it -> she
+        if (q.acceptAlsoOriginal && (cleanFix === 'it' || cleanFix === 'she') && (cleanPicked === 'it' || cleanPicked === 'is')) {
+          isCorrect = true;
+        }
+
+        const userDisp = (ans.wrongWord || ans.fixWord)
+          ? `Chọn từ sai: "${ans.wrongWord || '(chưa chọn)'}" → Sửa thành: "${ans.fixWord || '(chưa nhập)'}"`
+          : '(Chưa làm)';
+
+        gradingResults.push({
+          id: q.id,
+          part: 'Phần VI (Find Mistake)',
+          domain: q.domain,
+          skillName: q.skillName,
+          isCorrect,
+          userAnswerDisplay: userDisp,
+          correctAnswerDisplay: `Từ sai: "${q.wrongWord}" → Sửa thành: "${q.correctWord}" (${q.fullCorrectSentence})`,
+          explanation: q.explanation
+        });
+      });
+
+      // --- CHẤM PHẦN VII (31-35) ---
+      EXAM_DATA.part7.forEach(q => {
+        const userTF = studentState.part7[q.id];
+        const isCorrect = userTF === q.correct;
+        gradingResults.push({
+          id: q.id,
+          part: 'Phần VII (Reading T/F)',
+          domain: q.domain,
+          skillName: q.skillName,
+          isCorrect,
+          userAnswerDisplay: userTF ? (userTF === 'T' ? 'T (True)' : 'F (False)') : '(Chưa chọn)',
+          correctAnswerDisplay: q.correct === 'T' ? 'T (True)' : 'F (False)',
+          explanation: q.explanation
+        });
+      });
+
+      // --- CHẤM PHẦN VIII (36-40) ---
+      EXAM_DATA.part8.forEach(q => {
+        const userAns = studentState.part8[q.id] || '';
+        const normUser = normalizeText(userAns);
+        const isCorrect = q.acceptedAnswers.some(acc => normalizeText(acc) === normUser);
+        gradingResults.push({
+          id: q.id,
+          part: 'Phần VIII (Reading Q&A)',
+          domain: q.domain,
+          skillName: q.skillName,
+          isCorrect,
+          userAnswerDisplay: userAns.trim() || '(Chưa trả lời)',
+          correctAnswerDisplay: q.displayAnswer,
+          explanation: q.explanation
+        });
+      });
+
+      // Cập nhật giao diện Review tô đỏ câu sai / xanh câu đúng ngay trên bài làm
+      renderAllParts();
+      applyReviewHighlightsToPage();
+
+      // Hiển thị Popup tổng kết
+      const totalCorrect = gradingResults.filter(r => r.isCorrect).length;
+      const score10 = ((totalCorrect / 40) * 10).toFixed(1);
+      const studentName = nameVal || 'Học sinh Lớp 3A7';
+
+      document.getElementById('popupStudentName').textContent = `Học sinh: ${studentName} • Lớp 3A7`;
+      document.getElementById('popupCorrectCount').textContent = `${totalCorrect} / 40`;
+      document.getElementById('popupScore10').textContent = `${score10} đ`;
+
+      let encourageMsg = '';
+      if (totalCorrect >= 32) {
+        encourageMsg = `🌟 Xuất sắc quá ${studentName} ơi! Con đạt ${totalCorrect}/40 câu (${score10} điểm). Doraemon và Ms. Lâm Oanh rất tự hào về sự chăm chỉ và nắm chắc kiến thức của con!`;
+        playDingSound();
+        triggerConfetti();
+      } else if (totalCorrect >= 20) {
+        encourageMsg = `👍 Rất cố gắng ${studentName} nhé! Con làm đúng ${totalCorrect}/40 câu (${score10} điểm). Con đã nắm được các kiến thức cơ bản, hãy xem kỹ phần Báo cáo Năng lực để khắc phục các câu nhầm lẫn nhé!`;
+        playDingSound();
+        triggerConfetti();
+      } else {
+        encourageMsg = `💪 Cố lên ${studentName} ơi! Con đạt ${totalCorrect}/40 câu (${score10} điểm). Đừng lo lắng nhé, Doraemon và Ms. Lâm Oanh đã phân tích chi tiết từng lỗ hổng kiến thức để giúp con tiến bộ vượt bậc ở bài sau!`;
+        playBuzzSound();
+      }
+
+      document.getElementById('popupEncouragement').textContent = encourageMsg;
+      document.getElementById('scorePopupModal').classList.remove('hidden');
+
+      // Render sẵn nội dung báo cáo 4 bước
+      renderFourStepCompetencyReport(studentName, totalCorrect, score10);
+
+      // Cập nhật thanh dưới cùng
+      document.getElementById('reviewBanner').classList.remove('hidden');
+      document.getElementById('submitExamBtn').innerHTML = '<span>📊 XEM LẠI BÁO CÁO NĂNG LỰC</span>';
+    }
+
+    /* =========================================================================
+       7. TÔ MÀU ĐỎ / XANH & HIỂN THỊ GIẢI THÍCH TRỰC TIẾP TRÊN TRANG LÀM BÀI
+       ========================================================================= */
+    function applyReviewHighlightsToPage() {
+      gradingResults.forEach(res => {
+        const card = document.getElementById(`q-card-${res.id}`);
+        const badge = document.getElementById(`badge-${res.id}`);
+        const explainBox = document.getElementById(`explain-${res.id}`);
+
+        if (!card || !badge || !explainBox) return;
+
+        badge.classList.remove('hidden');
+        explainBox.classList.remove('hidden');
+
+        if (res.isCorrect) {
+          card.className = 'p-4 rounded-2xl bg-emerald-50/95 border-2 border-emerald-500 shadow-sm transition';
+          badge.className = 'text-xs px-2.5 py-0.5 rounded-full font-black bg-emerald-600 text-white';
+          badge.textContent = '✓ ĐÚNG';
+
+          explainBox.className = 'mt-3 p-3 rounded-xl bg-white/90 border border-emerald-300 text-xs sm:text-sm text-slate-700 space-y-1';
+          explainBox.innerHTML = `
+            <div class="font-extrabold text-emerald-800">✅ Đáp án của con: <span class="underline">${escapeHtml(res.userAnswerDisplay)}</span> (Chính xác!)</div>
+            <div class="text-slate-600">💡 <b>Giải thích:</b> ${res.explanation}</div>
+          `;
+        } else {
+          // Câu sai tô đỏ nổi bật + hiện rõ đáp án học sinh, đáp án đúng & lý do
+          card.className = 'p-4 rounded-2xl bg-rose-50/95 border-2 border-rose-500 shadow-md transition';
+          badge.className = 'text-xs px-2.5 py-0.5 rounded-full font-black bg-rose-600 text-white';
+          badge.textContent = '✕ SAI';
+
+          explainBox.className = 'mt-3 p-3.5 rounded-xl bg-white border-2 border-rose-300 text-xs sm:text-sm space-y-1.5';
+          explainBox.innerHTML = `
+            <div class="font-extrabold text-rose-700">❌ Đáp án của con: <span class="bg-rose-100 px-2 py-0.5 rounded text-rose-900">${escapeHtml(res.userAnswerDisplay)}</span></div>
+            <div class="font-extrabold text-emerald-700">✅ Đáp án đúng: <span class="bg-emerald-100 px-2 py-0.5 rounded text-emerald-900">${escapeHtml(res.correctAnswerDisplay)}</span></div>
+            <div class="text-slate-700 pt-1 border-t border-rose-100">📖 <b>Giải thích vì sao sai &amp; vì sao đúng:</b> ${res.explanation}</div>
+          `;
+        }
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    /* =========================================================================
+       8. XÂY DỰNG BÁO CÁO PHÂN TÍCH NĂNG LỰC 4 BƯỚC CHUẨN SƯ PHẠM
+       ========================================================================= */
+    function renderFourStepCompetencyReport(studentName, totalCorrect, score10) {
+      // Định nghĩa 4 mảng kiến thức trong Ma trận
+      const domains = [
+        {
+          key: 'vocab',
+          title: '1. Từ vựng & Chính tả (Vocabulary & Spelling)',
+          partsDesc: 'Phần I (Câu 1–5) & Phần II (Câu 6–10)',
+          total: 10,
+          defaultRootCauseType: 'Knowledge Gap (Hổng kiến thức nền từ vựng)',
+          defaultRootCauseDetail: 'Học sinh chưa nhớ mặt chữ hoặc chưa phân biệt được nhóm nghĩa của từ vựng theo chủ đề (số đếm, đồ dùng học tập, phòng chức năng, môn thể thao).'
+        },
+        {
+          key: 'grammar',
+          title: '2. Ngữ pháp & Cấu trúc câu (Grammar & Sentence Structures)',
+          partsDesc: 'Phần III (Câu 11–15), Phần V (Câu 21–25) & Phần VI (Câu 26–30)',
+          total: 15,
+          defaultRootCauseType: 'Grammar Gap & Careless Mistakes (Hổng ngữ pháp & Lỗi ẩu)',
+          defaultRootCauseDetail: 'Học sinh còn nhầm lẫn quy tắc dùng mạo từ a/an trước nguyên âm, chia động từ to be số ít/số nhiều (is/are), tính từ sở hữu (your) hoặc trật tự từ trong câu.'
+        },
+        {
+          key: 'comm',
+          title: '3. Giao tiếp & Phản xạ hội thoại (Functional Communication)',
+          partsDesc: 'Phần IV (Câu 16–20)',
+          total: 5,
+          defaultRootCauseType: 'Knowledge Gap (Chưa thuộc mẫu câu giao tiếp)',
+          defaultRootCauseDetail: 'Chưa nhận diện nhanh được cặp câu hỏi – đáp tương ứng theo ngữ cảnh (hỏi thăm sức khỏe, hỏi sở thích, câu hỏi Yes/No với Is that / Do you have).'
+        },
+        {
+          key: 'reading',
+          title: '4. Kỹ năng Đọc hiểu (Reading Comprehension - Scanning & Detail)',
+          partsDesc: 'Phần VII (Câu 31–35) & Phần VIII (Câu 36–40)',
+          total: 10,
+          defaultRootCauseType: 'Skill Deficit (Thiếu chiến thuật đọc tìm từ khóa - Scanning)',
+          defaultRootCauseDetail: 'Học sinh chưa có thói quen gạch chân từ khóa (Keywords) trong câu hỏi để đối chiếu ngược lại thông tin trên đoạn văn, dễ bị nhầm lẫn các chi tiết gây nhiễu (tuổi tác, hoạt động giờ ra chơi, tình trạng thư viện).'
+        }
+      ];
+
+      // Bước 2: Thống kê tỉ lệ và phân loại 3 mức độ năng lực
+      const domainStats = domains.map(d => {
+        const items = gradingResults.filter(r => r.domain === d.key);
+        const correct = items.filter(r => r.isCorrect).length;
+        const wrongItems = items.filter(r => !r.isCorrect);
+        const pct = Math.round((correct / d.total) * 100);
+
+        let level = '';
+        let levelBadgeClass = '';
+        let cardBorderClass = '';
+        if (pct > 80) {
+          level = 'Đã nắm chắc (Mastered)';
+          levelBadgeClass = 'bg-emerald-600 text-white';
+          cardBorderClass = 'border-emerald-300 bg-emerald-50/70';
+        } else if (pct >= 50) {
+          level = 'Chưa ổn định / Hay nhầm lẫn (Needs Practice)';
+          levelBadgeClass = 'bg-amber-500 text-white';
+          cardBorderClass = 'border-amber-300 bg-amber-50/70';
+        } else {
+          level = 'Hổng kiến thức / Yếu kém (Weakness)';
+          levelBadgeClass = 'bg-rose-600 text-white';
+          cardBorderClass = 'border-rose-300 bg-rose-50/70';
+        }
+
+        return {
+          ...d,
+          correct,
+          pct,
+          wrongItems,
+          level,
+          levelBadgeClass,
+          cardBorderClass
+        };
+      });
+
+      // Tìm điểm mạnh, điểm yếu và vấn đề lớn nhất cho Bước 4
+      const masteredList = domainStats.filter(d => d.pct > 80);
+      const practiceList = domainStats.filter(d => d.pct >= 50 && d.pct <= 80);
+      const weaknessList = domainStats.filter(d => d.pct < 50);
+
+      // Sắp xếp tìm mảng có tỉ lệ thấp nhất để phân tích vấn đề lớn nhất
+      const sortedByLowest = [...domainStats].sort((a, b) => a.pct - b.pct);
+      const biggestProblem = sortedByLowest[0];
+
+      const reportHtml = `
+        <!-- BƯỚC 1: MA TRẬN KIẾN THỨC -->
+        <div class="border-2 border-sky-200 rounded-2xl p-4 sm:p-5 bg-sky-50/50">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="px-3 py-1 rounded-xl bg-sky-600 text-white font-black text-xs">BƯỚC 1</span>
+            <h3 class="text-base sm:text-lg font-black text-sky-950">MA TRẬN KIẾN THỨC ĐỀ THI (KNOWLEDGE MATRIX)</h3>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm bg-white rounded-xl overflow-hidden shadow-sm">
+              <thead>
+                <tr class="bg-sky-700 text-white">
+                  <th class="p-2.5 font-extrabold">Mảng kiến thức / Kỹ năng</th>
+                  <th class="p-2.5 font-extrabold">Phạm vi câu hỏi</th>
+                  <th class="p-2.5 font-extrabold text-center">Số câu</th>
+                  <th class="p-2.5 font-extrabold">Mục tiêu đánh giá</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <td class="p-2.5 font-bold text-sky-900">Từ vựng &amp; Chính tả</td>
+                  <td class="p-2.5">Phần I (1–5), Phần II (6–10)</td>
+                  <td class="p-2.5 text-center font-black">10</td>
+                  <td class="p-2.5">Phân loại trường từ vựng &amp; ghi nhớ mặt chữ chuẩn xác.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-bold text-emerald-900">Ngữ pháp &amp; Cấu trúc câu</td>
+                  <td class="p-2.5">Phần III (11–15), V (21–25), VI (26–30)</td>
+                  <td class="p-2.5 text-center font-black">15</td>
+                  <td class="p-2.5">Mạo từ a/an, chia động từ, trật tự câu &amp; nhận diện lỗi sai.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-bold text-purple-900">Giao tiếp &amp; Phản xạ hội thoại</td>
+                  <td class="p-2.5">Phần IV (16–20)</td>
+                  <td class="p-2.5 text-center font-black">5</td>
+                  <td class="p-2.5">Ghép đúng cặp câu hỏi – đáp theo tình huống giao tiếp lớp 3.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-bold text-indigo-900">Kỹ năng Đọc hiểu (Reading)</td>
+                  <td class="p-2.5">Phần VII (31–35), Phần VIII (36–40)</td>
+                  <td class="p-2.5 text-center font-black">10</td>
+                  <td class="p-2.5">Kỹ năng đọc lướt tìm từ khóa (Scanning) &amp; trả lời chi tiết.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- BƯỚC 2: THỐNG KÊ LỖI SAI & PHÂN LOẠI 3 MỨC ĐỘ -->
+        <div class="border-2 border-indigo-200 rounded-2xl p-4 sm:p-5 bg-white">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="px-3 py-1 rounded-xl bg-indigo-600 text-white font-black text-xs">BƯỚC 2</span>
+            <h3 class="text-base sm:text-lg font-black text-indigo-950">THỐNG KÊ TỈ LỆ &amp; PHÂN LOẠI MỨC ĐỘ NĂNG LỰC</h3>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            ${domainStats.map(d => `
+              <div class="p-3.5 rounded-2xl border-2 ${d.cardBorderClass}">
+                <div class="flex items-start justify-between gap-2 mb-1.5">
+                  <div class="font-black text-sm text-slate-900">${d.title}</div>
+                  <div class="font-black text-base text-slate-900 whitespace-nowrap">${d.correct}/${d.total} (${d.pct}%)</div>
+                </div>
+                <div class="text-xs text-slate-600 mb-2">${d.partsDesc}</div>
+                <div class="w-full bg-white/80 h-2.5 rounded-full overflow-hidden mb-2 border border-slate-200">
+                  <div class="h-full ${d.pct > 80 ? 'bg-emerald-500' : d.pct >= 50 ? 'bg-amber-500' : 'bg-rose-500'}" style="width: ${d.pct}%"></div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg text-xs font-black ${d.levelBadgeClass}">${d.level}</span>
+                  ${d.wrongItems.length > 0
+                    ? `<span class="text-xs font-bold text-rose-700">Sai câu: ${d.wrongItems.map(w => w.id).join(', ')}</span>`
+                    : `<span class="text-xs font-bold text-emerald-700">Hoàn hảo 100%!</span>`
+                  }
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <!-- BƯỚC 3: PHÂN TÍCH NGUYÊN NHÂN GỐC RỄ (ROOT-CAUSE ANALYSIS) -->
+        <div class="border-2 border-amber-200 rounded-2xl p-4 sm:p-5 bg-amber-50/50">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="px-3 py-1 rounded-xl bg-amber-600 text-white font-black text-xs">BƯỚC 3</span>
+            <h3 class="text-base sm:text-lg font-black text-amber-950">PHÂN TÍCH "NGUYÊN NHÂN GỐC RỄ" CỦA LỖI SAI (ROOT-CAUSE ANALYSIS)</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 mb-3">
+            Hệ thống chẩn đoán nguyên nhân sai cho các mảng kiến thức chưa đạt mức Đã nắm chắc (&le; 80%). Con cũng có thể tự chọn lý do khiến con làm sai để Ms. Lâm Oanh hỗ trợ đúng cách:
+          </p>
+
+          <div class="space-y-3">
+            ${domainStats.filter(d => d.pct <= 80).length === 0
+              ? `<div class="p-3.5 rounded-xl bg-emerald-100 text-emerald-900 font-bold text-sm">🎉 Tuyệt vời! Tất cả các mảng kiến thức của con đều đạt trên 80% (Đã nắm chắc). Không phát hiện lỗ hổng kiến thức nghiêm trọng!</div>`
+              : domainStats.filter(d => d.pct <= 80).map(d => `
+                  <div class="p-3.5 rounded-xl bg-white border border-amber-300 space-y-2">
+                    <div class="font-black text-sm text-rose-800">
+                      ⚠️ ${d.title} — Đúng ${d.correct}/${d.total} câu (${d.pct}%) • Sai câu: ${d.wrongItems.map(w => '#' + w.id).join(', ')}
+                    </div>
+                    <div class="text-xs sm:text-sm text-slate-700">
+                      <span class="font-extrabold text-amber-800">🔍 Chẩn đoán hệ thống (${d.defaultRootCauseType}):</span> ${d.defaultRootCauseDetail}
+                    </div>
+                    <div class="pt-1 flex flex-col sm:flex-row sm:items-center gap-2">
+                      <label class="text-xs font-extrabold text-indigo-800">🗣️ Con tự nhận xét vì sao mình sai phần này:</label>
+                      <select
+                        onchange="saveSelfReflection('${d.key}', this.value)"
+                        class="text-xs font-bold bg-indigo-50 border border-indigo-200 rounded-lg px-2.5 py-1.5 text-indigo-900 focus:outline-none"
+                      >
+                        <option value="">-- Chọn nguyên nhân của con --</option>
+                        <option value="Knowledge Gap">1. Hổng từ vựng (Con chưa biết nghĩa của từ mới)</option>
+                        <option value="Grammar Gap">2. Hổng ngữ pháp (Con chưa nhớ quy tắc chia động từ / trật tự câu)</option>
+                        <option value="Skill Deficit">3. Thiếu kỹ năng làm bài (Con chưa biết tìm từ khóa Keywords khi đọc)</option>
+                        <option value="Careless Mistake">4. Do ẩu / Thiếu tập trung (Con biết làm nhưng đọc vội nên chọn nhầm)</option>
+                      </select>
+                    </div>
+                  </div>
+                `).join('')
+            }
+          </div>
+        </div>
+
+        <!-- BƯỚC 4: BẢN ĐÁNH GIÁ NĂNG LỰC CỤ THỂ (COMPETENCY EVALUATION PROFILE) -->
+        <div class="border-2 border-emerald-300 rounded-2xl p-4 sm:p-6 bg-gradient-to-br from-white to-emerald-50/70 shadow-sm">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="px-3 py-1 rounded-xl bg-emerald-600 text-white font-black text-xs">BƯỚC 4</span>
+            <h3 class="text-base sm:text-lg font-black text-emerald-950">BÁO CÁO ĐÁNH GIÁ NĂNG LỰC CỤ THỂ (COMPETENCY EVALUATION PROFILE)</h3>
+          </div>
+
+          <div class="bg-white border-2 border-slate-200 rounded-2xl p-4 sm:p-5 space-y-3 text-xs sm:text-sm leading-relaxed">
+            <div class="pb-2 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+              <div class="font-black text-base sm:text-lg text-sky-900 uppercase">
+                📋 BÁO CÁO NĂNG LỰC: ${escapeHtml(studentName)}
+              </div>
+              <div class="font-black text-indigo-700">Tổng điểm: ${totalCorrect}/40 câu (${score10} điểm)</div>
+            </div>
+
+            <div>
+              <span class="font-black text-emerald-700">1. Điểm mạnh (Đã nắm chắc kiến thức &gt; 80%):</span>
+              <p class="text-slate-700 mt-0.5">
+                ${masteredList.length > 0
+                  ? masteredList.map(m => `<b>${m.title}</b> (${m.correct}/${m.total} câu - ${m.pct}%)`).join('; ') + '. Học sinh vận dụng tốt kiến thức nền tảng ở các phần này.'
+                  : 'Hiện tại chưa có mảng kiến thức nào vượt mức 80%. Học sinh cần củng cố đồng đều các mảng từ vựng và mẫu câu cơ bản lớp 3.'
+                }
+              </p>
+            </div>
+
+            <div>
+              <span class="font-black text-amber-700">2. Điểm yếu &amp; Mảng chưa ổn định (Tỉ lệ &le; 80%):</span>
+              <p class="text-slate-700 mt-0.5">
+                ${[...weaknessList, ...practiceList].length > 0
+                  ? [...weaknessList, ...practiceList].map(w => `<b>${w.title}</b> (${w.correct}/${w.total} câu - ${w.pct}% – mức <i>${w.level}</i>)`).join('; ') + '.'
+                  : 'Không có mảng kiến thức yếu. Học sinh duy trì phong độ rất tốt!'
+                }
+              </p>
+            </div>
+
+            <div>
+              <span class="font-black text-rose-700">3. Vấn đề lớn nhất &amp; Giải pháp khắc phục từ Ms. Lâm Oanh:</span>
+              <p class="text-slate-700 mt-0.5">
+                ${biggestProblem.pct === 100
+                  ? 'Học sinh hoàn thành xuất sắc 100% các câu hỏi. Khuyến khích con luyện tập thêm các bài đọc mở rộng nâng cao.'
+                  : `Mảng cần ưu tiên cải thiện nhất là <b>${biggestProblem.title}</b> (tỉ lệ đúng <b>${biggestProblem.pct}%</b>).
+                     <br/>• <b>Nguyên nhân cốt lõi:</b> ${biggestProblem.defaultRootCauseDetail}
+                     <br/>• <b>Lời khuyên ôn tập:</b> Con hãy bấm nút <i>"Về lại bài làm"</i> bên dưới, xem kỹ các câu được tô viền <b>ĐỎ</b>, đọc phần giải thích từng câu và chép lại các từ vựng/mẫu câu sai vào sổ tay tiếng Anh để ghi nhớ sâu nhé!`
+                }
+              </p>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('reportBodyContent').innerHTML = reportHtml;
+    }
+
+    function saveSelfReflection(domainKey, reason) {
+      studentState.rootCauseSelfReflection[domainKey] = reason;
+      if (reason) {
+        playClickSound();
+        showToast('Đã ghi nhận tự đánh giá của con vào hồ sơ!', '📝');
+      }
+    }
+
+    /* =========================================================================
+       9. ĐIỀU KHIỂN POPUP & LÀM LẠI BÀI
+       ========================================================================= */
+    function openReportModal() {
+      document.getElementById('scorePopupModal').classList.add('hidden');
+      document.getElementById('reportModal').classList.remove('hidden');
+    }
+
+    function closeAllModalsToReview() {
+      document.getElementById('scorePopupModal').classList.add('hidden');
+      document.getElementById('reportModal').classList.add('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      showToast('Các câu sai đã được tô viền ĐỎ kèm giải thích chi tiết!', '🔍');
+    }
+
+    function resetExam() {
+      document.getElementById('reviewBanner').classList.add('hidden');
+      document.getElementById('submitExamBtn').innerHTML = '<span>🚀 NỘP BÀI &amp; CHẤM ĐIỂM</span>';
+      initExam();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      showToast('Đã làm mới bài thi và xáo trộn lại đáp án!', '🔄');
+    }
+
+    // Khởi chạy ứng dụng khi tải trang xong
+    window.onload = function () {
+      initExam();
+    };
+  </script>
+</body>
+</html>
